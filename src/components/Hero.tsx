@@ -2,7 +2,7 @@ import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion
 import { ArrowDown, ArrowRight, KeyRound, MapPin, Smartphone, Tag } from 'lucide-react';
 import { useRef } from 'react';
 import { useLanguage } from '../i18n';
-import { fileUrl, isEntryAvailable, useVersion } from '../version';
+import { useVersion } from '../version';
 import { useMagnetic } from '../motion';
 import { AnimatedText } from './AnimatedText';
 import { PhoneMockup } from './PhoneMockup';
@@ -12,11 +12,8 @@ const ease: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
 export function Hero() {
   const { t } = useLanguage();
-  const { data, getEntry } = useVersion();
+  const { data } = useVersion();
   const reduce = useReducedMotion();
-  const primary = getEntry('arm64-v8a');
-  const available = isEntryAvailable(primary);
-  const href = available && primary ? fileUrl(primary.file) : '#download';
   const magnetic = useMagnetic(6);
 
   const visualRef = useRef<HTMLDivElement>(null);
@@ -95,8 +92,7 @@ export function Hero() {
           <motion.div className="hero-actions" variants={item}>
             <motion.a
               className="btn btn--teal btn--lg"
-              href={href}
-              download={available ? '' : undefined}
+              href="#download"
               {...magnetic}
             >
               <ArrowDown size={18} strokeWidth={2.3} />
