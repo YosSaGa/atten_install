@@ -428,9 +428,9 @@ function readStoredLang(): Lang {
     const stored = window.localStorage.getItem(storageKey);
     if (stored && langs.includes(stored as Lang)) return stored as Lang;
   } catch {
-    // Storage can be blocked; fall back to Thai.
+    // Storage can be blocked; fall back to English.
   }
-  return 'th';
+  return 'en';
 }
 
 type LanguageValue = {
