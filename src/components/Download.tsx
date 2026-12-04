@@ -243,7 +243,14 @@ export function DownloadSection() {
 
           <div className="download-actions">
             <div className="primary-download">
-              <span className="primary-download-glow" aria-hidden="true" />
+              <motion.span
+                className="primary-download-glow"
+                aria-hidden="true"
+                initial={reduce ? false : { x: -110, y: 52, opacity: 0.2 }}
+                whileInView={{ x: 0, y: 0, opacity: 1 }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: reduce ? 0 : 1.05, ease: 'easeOut' }}
+              />
               <div className="primary-top">
                 <span className="abi-badge">arm64-v8a</span>
                 <span className="primary-arch">64-bit</span>

@@ -21,7 +21,8 @@ function ScreenCard({
   title: string;
   index: number;
 }) {
-  const reveal = useReveal({ delay: index * 0.12, y: 65, scale: 0.92, amount: 0.15 });
+  const reveal = useReveal({ delay: index * 0.05, y: 18, amount: 0.15 });
+  const handset = useReveal({ delay: 0.1 + index * 0.05, y: 32, rotateX: 9, scale: 0.97, amount: 0.12 });
 
   return (
     <motion.article className="screen-card" {...reveal}>
@@ -32,7 +33,11 @@ function ScreenCard({
         <span className="screen-num">{index + 1}</span>
         <h3>{title}</h3>
       </div>
-      <PhoneMockup screen={screen} />
+      <div style={{ perspective: 900, width: '100%', display: 'grid', justifyItems: 'center' }}>
+        <motion.div style={{ width: '100%', display: 'grid', justifyItems: 'center', transformOrigin: 'center bottom' }} {...handset}>
+          <PhoneMockup screen={screen} />
+        </motion.div>
+      </div>
     </motion.article>
   );
 }

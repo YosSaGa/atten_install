@@ -129,7 +129,13 @@ export function Header() {
               aria-label={open ? t('a11y.menuClose') : t('a11y.menuOpen')}
               onClick={() => setOpen((value) => !value)}
             >
-              {open ? <X size={20} /> : <Menu size={20} />}
+              <motion.span
+                style={{ display: 'grid' }}
+                animate={{ rotate: reduce ? 0 : open ? 90 : 0 }}
+                transition={{ duration: 0.22, ease: EASE }}
+              >
+                {open ? <X size={20} /> : <Menu size={20} />}
+              </motion.span>
             </button>
           </div>
         </motion.div>
@@ -140,10 +146,10 @@ export function Header() {
           <motion.div
             id="mobile-menu"
             className="mobile-menu"
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
-            transition={{ duration: 0.22, ease: 'easeOut' }}
+            initial={reduce ? false : { opacity: 0, clipPath: 'inset(0 0 100% 0)' }}
+            animate={{ opacity: 1, clipPath: 'inset(0 0 0% 0)' }}
+            exit={{ opacity: 0, clipPath: 'inset(0 0 100% 0)', transition: { duration: reduce ? 0 : 0.2 } }}
+            transition={{ duration: reduce ? 0 : 0.38, ease: EASE }}
           >
             <motion.nav
               className="mobile-nav"
