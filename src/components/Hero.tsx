@@ -1,6 +1,6 @@
-import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
+import { animate, motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { ArrowDown, ArrowRight, KeyRound, MapPin, Smartphone, Tag } from 'lucide-react';
-import { useRef } from 'react';
+import { useEffect, useRef, type MouseEvent } from 'react';
 import { useLanguage } from '../i18n';
 import { useVersion } from '../version';
 import { useMagnetic } from '../motion';
@@ -15,6 +15,38 @@ export function Hero() {
   const { data } = useVersion();
   const reduce = useReducedMotion();
   const magnetic = useMagnetic(6);
+  const stopScrollRef = useRef<() => void>(() => {});
+
+  useEffect(() => () => stopScrollRef.current(), []);
+
+  function scrollToDownload(event: MouseEvent<HTMLAnchorElement>) {
+    if (reduce || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const destination = document.getElementById('download');
+    if (!destination) return;
+
+    event.preventDefault();
+    stopScrollRef.current();
+    const scrollPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    const target = Math.max(0, destination.getBoundingClientRect().top + window.scrollY - scrollPadding);
+    const animation = animate(window.scrollY, target, {
+      duration: 1.35,
+      ease: [0.22, 1, 0.36, 1],
+      onUpdate: (top) => window.scrollTo({ top, behavior: 'instant' }),
+      onComplete: () => stopScrollRef.current(),
+    });
+    const stop = () => {
+      animation.stop();
+      window.removeEventListener('wheel', stop);
+      window.removeEventListener('touchstart', stop);
+      window.removeEventListener('keydown', stop);
+      stopScrollRef.current = () => {};
+    };
+    stopScrollRef.current = stop;
+    window.addEventListener('wheel', stop, { passive: true });
+    window.addEventListener('touchstart', stop, { passive: true });
+    window.addEventListener('keydown', stop);
+    if (window.location.hash !== '#download') history.pushState(null, '', '#download');
+  }
 
   const visualRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
@@ -93,6 +125,7 @@ export function Hero() {
             <motion.a
               className="btn btn--teal btn--lg"
               href="#download"
+              onClick={scrollToDownload}
               {...magnetic}
             >
               <ArrowDown size={18} strokeWidth={2.3} />
