@@ -1,9 +1,10 @@
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { Camera, FileDown, ReceiptText, Wrench } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { useLanguage } from '../i18n';
 import { useReveal, useTilt } from '../motion';
 import { AnimatedText } from './AnimatedText';
+import { SectionKicker } from './SectionKicker';
 
 type Feature = {
   icon: typeof Camera;
@@ -13,36 +14,66 @@ type Feature = {
 };
 
 function TimelineVisual() {
+  const reduce = useReducedMotion();
+
   return (
     <div className="fv-timeline" aria-hidden="true">
       {[0, 1, 2, 3].map((step) => (
-        <span key={step} className={step === 0 ? 'is-done' : ''}>
+        <motion.span
+          key={step}
+          className={step === 0 ? 'is-done' : ''}
+          initial={reduce ? false : { opacity: 0, scale: 0.5 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true, amount: 0.8 }}
+          transition={{ delay: step * 0.09, duration: reduce ? 0 : 0.4, ease: 'backOut' }}
+        >
           {step === 0 ? <Camera size={8} /> : <i />}
-        </span>
+        </motion.span>
       ))}
     </div>
   );
 }
 
 function JobVisual() {
+  const reduce = useReducedMotion();
+
   return (
     <div className="fv-job" aria-hidden="true">
-      <span className="fv-job-strip" />
+      <motion.span
+        className="fv-job-strip"
+        initial={reduce ? false : { scaleX: 0 }}
+        whileInView={{ scaleX: 1 }}
+        viewport={{ once: true, amount: 0.8 }}
+        transition={{ duration: reduce ? 0 : 0.7, ease: 'easeOut' }}
+      />
       <div className="fv-job-row">
         <strong>JOB-0001</strong>
         <span>IN PROGRESS</span>
       </div>
-      <span className="fv-job-line" />
+      <motion.span
+        className="fv-job-line"
+        initial={reduce ? false : { scaleX: 0 }}
+        whileInView={{ scaleX: 1 }}
+        viewport={{ once: true, amount: 0.8 }}
+        transition={{ duration: reduce ? 0 : 0.6, delay: reduce ? 0 : 0.25, ease: 'easeOut' }}
+      />
     </div>
   );
 }
 
 function PayVisual() {
+  const reduce = useReducedMotion();
+
   return (
     <div className="fv-pay" aria-hidden="true">
       <span className="fv-pay-formula">Base ÷ 30 ÷ 8</span>
       <span className="fv-pay-bar">
-        <i />
+        <motion.i
+          initial={reduce ? false : { width: 0 }}
+          whileInView={{ width: '64%' }}
+          viewport={{ once: true, amount: 0.8 }}
+          transition={{ duration: reduce ? 0 : 0.9, delay: reduce ? 0 : 0.15, ease: 'easeOut' }}
+        />
       </span>
       <span className="fv-pay-note">ESTIMATE</span>
     </div>
@@ -50,15 +81,23 @@ function PayVisual() {
 }
 
 function PdfVisual() {
+  const reduce = useReducedMotion();
+
   return (
     <div className="fv-pdf" aria-hidden="true">
       <span className="fv-pdf-icon">
         <FileDown size={13} />
       </span>
       <span className="fv-pdf-lines">
-        <i />
-        <i />
-        <i />
+        {[0, 1, 2].map((line) => (
+          <motion.i
+            key={line}
+            initial={reduce ? false : { scaleX: 0 }}
+            whileInView={{ scaleX: 1 }}
+            viewport={{ once: true, amount: 0.8 }}
+            transition={{ duration: reduce ? 0 : 0.5, delay: reduce ? 0 : 0.1 + line * 0.1, ease: 'easeOut' }}
+          />
+        ))}
       </span>
       <span className="fv-pdf-tag">PDF</span>
     </div>
@@ -123,6 +162,7 @@ export function Features() {
       <div className="wrap">
         <div className="section-head">
           <motion.div {...head}>
+            <SectionKicker index="01" />
             <p className="eyebrow">{t('features.eyebrow')}</p>
             <h2 className="display">
               <AnimatedText text={t('features.title')} />

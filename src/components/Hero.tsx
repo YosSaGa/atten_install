@@ -3,8 +3,10 @@ import { ArrowDown, ArrowRight, KeyRound, MapPin, Smartphone, Tag } from 'lucide
 import { useRef } from 'react';
 import { useLanguage } from '../i18n';
 import { fileUrl, isEntryAvailable, useVersion } from '../version';
+import { useMagnetic } from '../motion';
 import { AnimatedText } from './AnimatedText';
 import { PhoneMockup } from './PhoneMockup';
+import { Ticker } from './Ticker';
 
 const ease: [number, number, number, number] = [0.22, 1, 0.36, 1];
 
@@ -15,6 +17,7 @@ export function Hero() {
   const primary = getEntry('arm64-v8a');
   const available = isEntryAvailable(primary);
   const href = available && primary ? fileUrl(primary.file) : '#download';
+  const magnetic = useMagnetic(6);
 
   const visualRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
@@ -49,17 +52,30 @@ export function Hero() {
         show: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.4, ease } },
       };
 
+  const tickerItems = [
+    t('features.1.title'),
+    t('features.2.title'),
+    t('features.3.title'),
+    t('features.4.title'),
+    t('install.title'),
+    'Cirrus Marine Group',
+  ];
+
   return (
     <section className="hero" id="top">
       <div className="hero-bg" aria-hidden="true">
-        <span className="hero-dot-grid" />
+        <span className="hero-grid" />
+        <span className="hero-glow" />
+        <span className="hero-ghost">EMS</span>
+        <span className="hero-rail hero-rail--left" />
+        <span className="hero-rail hero-rail--right" />
       </div>
 
       <div className="wrap hero-inner">
         <motion.div className="hero-copy" variants={container} initial="hidden" animate="show">
-          <motion.p className="eyebrow" variants={item}>
-            <span className="eyebrow-dot" aria-hidden="true" />
-            {t('hero.eyebrow')}
+          <motion.p className="hero-status" variants={item}>
+            <span className="hero-status-dot" aria-hidden="true" />
+            <span>{t('hero.eyebrow')}</span>
           </motion.p>
 
           <h1 className="hero-title display">
@@ -77,15 +93,16 @@ export function Hero() {
           />
 
           <motion.div className="hero-actions" variants={item}>
-            <a
-              className="btn btn--navy btn--lg"
+            <motion.a
+              className="btn btn--teal btn--lg"
               href={href}
               download={available ? '' : undefined}
+              {...magnetic}
             >
               <ArrowDown size={18} strokeWidth={2.3} />
               {t('hero.primary')}
-            </a>
-            <a className="btn btn--outline btn--lg" href="#features">
+            </motion.a>
+            <a className="btn btn--ghost btn--lg" href="#features">
               {t('hero.secondary')}
               <ArrowRight size={17} strokeWidth={2.2} />
             </a>
@@ -116,6 +133,7 @@ export function Hero() {
           animate={reduce ? undefined : { opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.18, ease }}
         >
+          <span className="hero-glow-phone" aria-hidden="true" />
           <motion.span
             className="hero-frame"
             aria-hidden="true"
@@ -133,6 +151,7 @@ export function Hero() {
             animate={reduce ? undefined : { opacity: 1 }}
             transition={{ duration: 1.2, delay: 0.4 }}
           />
+          <span className="hero-sweep" aria-hidden="true" />
 
           <motion.div
             className="hero-phone-wrap"
@@ -161,8 +180,34 @@ export function Hero() {
               v{data.version}
             </motion.span>
           )}
+          <span className="hero-demo">{t('hero.demo')}</span>
         </motion.div>
       </div>
+
+      <motion.div
+        className="wrap hero-foot"
+        initial={reduce ? undefined : { opacity: 0, y: 10 }}
+        animate={reduce ? undefined : { opacity: 1, y: 0 }}
+        transition={{ duration: 0.6, delay: 0.9, ease }}
+      >
+        <a className="hero-scroll" href="#features">
+          <span className="hero-scroll-line" aria-hidden="true">
+            <i />
+          </span>
+          {t('hero.scroll')}
+        </a>
+        <p className="hero-meta">
+          Android 7.0+
+          {data?.version && (
+            <>
+              <span aria-hidden="true">/</span> v{data.version}
+            </>
+          )}
+          <span aria-hidden="true">/</span> arm64-v8a
+        </p>
+      </motion.div>
+
+      <Ticker items={tickerItems} />
     </section>
   );
 }

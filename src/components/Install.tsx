@@ -1,8 +1,9 @@
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { Download, LogIn, ShieldCheck } from 'lucide-react';
 import { useLanguage } from '../i18n';
 import { useReveal } from '../motion';
 import { AnimatedText } from './AnimatedText';
+import { SectionKicker } from './SectionKicker';
 
 type Step = {
   icon: typeof Download;
@@ -15,22 +16,23 @@ function InstallStep({ step, index }: { step: Step; index: number }) {
   const reveal = useReveal({ delay: 0.1 + index * 0.12, y: 26, amount: 0.35 });
 
   return (
-    <motion.div className="install-step" {...reveal}>
-      <div className="install-step-top">
-        <span className="install-num">0{index + 1}</span>
-        <span className="install-icon">
-          <Icon size={22} strokeWidth={1.9} />
-        </span>
+    <motion.div className="install-reveal" {...reveal}>
+      <div className="install-step" data-step={String(index + 1).padStart(2, '0')}>
+        <div className="install-step-top">
+          <span className="install-num">0{index + 1}</span>
+          <span className="install-icon">
+            <Icon size={22} strokeWidth={1.9} />
+          </span>
+        </div>
+        <h3>{step.title}</h3>
+        <p>{step.desc}</p>
       </div>
-      <h3>{step.title}</h3>
-      <p>{step.desc}</p>
     </motion.div>
   );
 }
 
 export function Install() {
   const { t } = useLanguage();
-  const reduce = useReducedMotion();
   const head = useReveal({ y: 18 });
 
   const steps = [
@@ -47,7 +49,8 @@ export function Install() {
       <div className="wrap">
         <div className="install-head">
           <motion.div {...head}>
-            <p className="eyebrow eyebrow--light">{t('install.eyebrow')}</p>
+            <SectionKicker index="03" />
+            <p className="eyebrow">{t('install.eyebrow')}</p>
             <h2 className="display">
               <AnimatedText text={t('install.title')} />
             </h2>
@@ -56,21 +59,6 @@ export function Install() {
         </div>
 
         <div className="install-track">
-          <svg className="route-line" viewBox="0 0 1000 44" preserveAspectRatio="none" aria-hidden="true">
-            <motion.path
-              d="M 40 22 C 260 4, 740 4, 960 22"
-              fill="none"
-              stroke="rgba(50, 213, 192, 0.45)"
-              strokeWidth="2"
-              strokeDasharray="1 9"
-              strokeLinecap="round"
-              initial={{ pathLength: reduce ? 1 : 0 }}
-              whileInView={{ pathLength: 1 }}
-              viewport={{ once: true, amount: 0.6 }}
-              transition={{ duration: reduce ? 0 : 1.1, ease: 'easeInOut' }}
-            />
-          </svg>
-
           <div className="install-grid">
             {steps.map((step, index) => (
               <InstallStep key={step.title} step={step} index={index} />

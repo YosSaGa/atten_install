@@ -18,6 +18,7 @@ import { useLanguage } from '../i18n';
 import { copyText, usePlatform } from '../lib';
 import { useReveal } from '../motion';
 import { AnimatedText } from './AnimatedText';
+import { SectionKicker } from './SectionKicker';
 import {
   fileUrl,
   formatBytes,
@@ -161,6 +162,7 @@ export function DownloadSection() {
       <div className="wrap">
         <motion.div className="download-shell" {...shell}>
           <div className="download-info">
+            <SectionKicker index="04" />
             <div className="download-title-row">
               <p className="eyebrow">{t('download.eyebrow')}</p>
               {!published && status === 'ready' && (

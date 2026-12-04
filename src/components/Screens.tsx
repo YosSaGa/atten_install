@@ -3,6 +3,7 @@ import { useLanguage } from '../i18n';
 import { useReveal } from '../motion';
 import { AnimatedText } from './AnimatedText';
 import { PhoneMockup, type PhoneScreen } from './PhoneMockup';
+import { SectionKicker } from './SectionKicker';
 
 const steps: { screen: PhoneScreen; key: 'screens.1.title' | 'screens.2.title' | 'screens.3.title' | 'screens.4.title' }[] = [
   { screen: 'attendance', key: 'screens.1.title' },
@@ -24,6 +25,9 @@ function ScreenCard({
 
   return (
     <motion.article className="screen-card" {...reveal}>
+      <span className="screen-ghost" aria-hidden="true">
+        {String(index + 1).padStart(2, '0')}
+      </span>
       <div className="screen-step">
         <span className="screen-num">{index + 1}</span>
         <h3>{title}</h3>
@@ -42,6 +46,7 @@ export function Screens() {
       <div className="wrap">
         <div className="section-head">
           <motion.div {...head}>
+            <SectionKicker index="02" />
             <p className="eyebrow">{t('screens.eyebrow')}</p>
             <h2 className="display">
               <AnimatedText text={t('screens.title')} />

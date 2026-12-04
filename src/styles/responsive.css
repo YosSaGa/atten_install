@@ -17,6 +17,10 @@
   .menu-toggle {
     display: grid;
   }
+
+  .hero-rail {
+    display: none;
+  }
 }
 
 @media (min-width: 901px) and (max-width: 1180px) {
@@ -119,7 +123,7 @@
   }
 
   html[lang='en'] .hero-title {
-    max-width: 13ch;
+    max-width: 14ch;
     font-size: clamp(3.2rem, 9vw, 5rem);
   }
 
@@ -163,34 +167,33 @@
   }
 
   .install-step {
-    display: grid;
-    grid-template-columns: 44px minmax(0, 1fr);
-    column-gap: 14px;
+    display: block;
+    padding: 22px 20px;
   }
 
   .install-step-top {
-    display: contents;
-  }
-
-  .install-num {
-    grid-row: 1;
-    grid-column: 1;
-    box-shadow: none;
-    align-self: start;
+    display: flex;
+    margin-bottom: 16px;
   }
 
   .install-icon {
-    display: none;
+    display: grid;
   }
 
   .install-step h3 {
-    grid-column: 2;
-    margin: 2px 0 5px;
+    margin: 0 0 6px;
   }
 
   .install-step p {
-    grid-column: 2;
     max-width: 46ch;
+  }
+
+  .hero-foot {
+    padding-bottom: 18px;
+  }
+
+  .hero-meta {
+    display: none;
   }
 
   .footer-top {
@@ -260,10 +263,6 @@
 
   .primary-meta {
     gap: 24px;
-  }
-
-  .footer-wordmark span {
-    transform: translateY(8%);
   }
 }
 
@@ -335,7 +334,7 @@
   }
 
   .hero-title {
-    font-size: clamp(2.1rem, 9.6vw, 2.6rem);
+    font-size: clamp(2.2rem, 10vw, 2.7rem);
   }
 
   html[lang='en'] .hero-title {

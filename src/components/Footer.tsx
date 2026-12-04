@@ -1,6 +1,5 @@
-import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowDownToLine } from 'lucide-react';
-import { useRef } from 'react';
 import groupLogo from '../assets/img/cirrus_group_logo.png';
 import { useLanguage } from '../i18n';
 import { EASE, useReveal } from '../motion';
@@ -8,19 +7,12 @@ import { EASE, useReveal } from '../motion';
 export function Footer() {
   const { t } = useLanguage();
   const reduce = useReducedMotion();
-  const footerRef = useRef<HTMLElement>(null);
   const brand = useReveal({ y: 22, amount: 0.2 });
   const meta = useReveal({ y: 22, delay: 0.1, amount: 0.2 });
   const bottom = useReveal({ y: 14, delay: 0.18, amount: 0.4 });
 
-  const { scrollYProgress } = useScroll({
-    target: footerRef,
-    offset: ['start end', 'end end'],
-  });
-  const wordY = useTransform(scrollYProgress, [0, 1], ['14%', '-8%']);
-
   return (
-    <footer className="site-footer" ref={footerRef}>
+    <footer className="site-footer">
       <div className="wrap">
         <div className="footer-top">
           <motion.div className="footer-brand" {...brand}>
@@ -53,10 +45,14 @@ export function Footer() {
         aria-hidden="true"
         initial={reduce ? false : { opacity: 0, y: 60, clipPath: 'inset(0 0 100% 0)' }}
         whileInView={{ opacity: 1, y: 0, clipPath: 'inset(0 0 0% 0)' }}
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true, margin: '0px 0px 200px 0px' }}
         transition={{ duration: reduce ? 0 : 1, ease: EASE }}
       >
-        <motion.span style={reduce ? undefined : { y: wordY }}>CIRRUS EMS</motion.span>
+        <div className={`footer-wordmark-track${reduce ? ' is-static' : ''}`}>
+          <span>CIRRUS EMS</span>
+          <span>CIRRUS EMS</span>
+          <span>CIRRUS EMS</span>
+        </div>
       </motion.div>
     </footer>
   );

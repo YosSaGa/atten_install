@@ -1,7 +1,7 @@
 /* ---------- Download ---------- */
 
 .download {
-  background: linear-gradient(180deg, var(--canvas), #edf3f5);
+  background: linear-gradient(180deg, var(--canvas), #e6eef1);
 }
 
 .download-shell {
@@ -12,9 +12,19 @@
   overflow: hidden;
   padding: clamp(24px, 4vw, 46px);
   border: 1px solid var(--border);
-  border-radius: 32px;
-  background: var(--surface);
-  box-shadow: 0 30px 80px -60px rgba(16, 45, 64, 0.5);
+  border-radius: 30px;
+  background: #fdfefe;
+  box-shadow: 0 40px 90px -70px rgba(10, 37, 52, 0.6);
+}
+
+.download-shell::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 32px;
+  left: 32px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(47, 220, 193, 0.7), transparent);
 }
 
 .download-info {
@@ -217,10 +227,11 @@
   position: relative;
   overflow: hidden;
   padding: clamp(20px, 3vw, 28px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 24px;
-  background: linear-gradient(150deg, #14384e, #0a2231);
+  background: linear-gradient(150deg, #123a4e, #061a26);
   color: var(--ink-light);
-  box-shadow: 0 30px 60px -40px rgba(10, 34, 49, 0.9);
+  box-shadow: 0 34px 64px -44px rgba(6, 26, 38, 0.95);
 }
 
 .primary-download-glow {
@@ -619,6 +630,7 @@
 }
 
 .faq-item {
+  position: relative;
   overflow: hidden;
   border: 1px solid var(--border);
   border-radius: 16px;
@@ -626,9 +638,29 @@
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+.faq-item::before {
+  content: '';
+  position: absolute;
+  top: 14px;
+  bottom: 14px;
+  left: 0;
+  width: 3px;
+  border-radius: 0 2px 2px 0;
+  background: var(--teal);
+  transform: scaleY(0);
+  transform-origin: 50% 0;
+  transition: transform 0.28s var(--ease);
+  pointer-events: none;
+}
+
+.faq-item:hover::before,
+.faq-item.is-open::before {
+  transform: scaleY(1);
+}
+
 .faq-item.is-open {
-  border-color: #c4d8df;
-  box-shadow: 0 18px 40px -32px rgba(16, 45, 64, 0.5);
+  border-color: #b9d2da;
+  box-shadow: 0 22px 46px -38px rgba(10, 37, 52, 0.55);
 }
 
 .faq-item h3 {
@@ -796,18 +828,35 @@
 .footer-wordmark {
   position: relative;
   overflow: hidden;
-  margin-top: 8px;
+  margin-top: 4px;
   text-align: center;
-  line-height: 0.7;
+  line-height: 0.72;
   pointer-events: none;
 }
 
-.footer-wordmark span {
+.footer-wordmark-track {
+  display: flex;
+  width: max-content;
+  animation: footer-marquee 46s linear infinite;
+}
+
+.footer-wordmark-track span {
   display: block;
-  color: rgba(255, 255, 255, 0.055);
+  padding-right: 0.14em;
+  color: rgba(255, 255, 255, 0.085);
   font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(5rem, 18vw, 15rem);
+  font-size: clamp(5rem, 16vw, 13rem);
   letter-spacing: 0.01em;
+  line-height: 0.8;
   white-space: nowrap;
-  transform: translateY(12%);
+}
+
+.footer-wordmark-track.is-static {
+  animation: none;
+}
+
+@keyframes footer-marquee {
+  to {
+    transform: translateX(-33.3333%);
+  }
 }

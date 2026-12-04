@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useLanguage } from '../i18n';
 import { useReveal } from '../motion';
 import { AnimatedText } from './AnimatedText';
+import { SectionKicker } from './SectionKicker';
 
 type FaqItemProps = {
   index: number;
@@ -70,6 +71,7 @@ export function Faq() {
       <div className="wrap faq-layout">
         <div className="section-head section-head--faq">
           <motion.div {...head}>
+            <SectionKicker index="06" />
             <p className="eyebrow">{t('faq.eyebrow')}</p>
             <h2 className="display">
               <AnimatedText text={t('faq.title')} />

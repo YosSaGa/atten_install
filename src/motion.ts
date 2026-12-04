@@ -99,3 +99,29 @@ export function useTilt(max = 5) {
     },
   };
 }
+
+/**
+ * Pulls a control a few pixels toward the cursor. Used on the hero CTA only:
+ * enough to feel alive, small enough that the hit area never moves away.
+ */
+export function useMagnetic(strength = 7) {
+  const reduce = useReducedMotion();
+  const x = useSpring(0, { stiffness: 300, damping: 24, mass: 0.4 });
+  const y = useSpring(0, { stiffness: 300, damping: 24, mass: 0.4 });
+
+  if (reduce) return {};
+
+  return {
+    style: { x, y },
+    onPointerMove: (event: PointerEvent<HTMLElement>) => {
+      if (event.pointerType !== 'mouse') return;
+      const rect = event.currentTarget.getBoundingClientRect();
+      x.set(((event.clientX - rect.left) / rect.width - 0.5) * strength * 2);
+      y.set(((event.clientY - rect.top) / rect.height - 0.5) * strength);
+    },
+    onPointerLeave: () => {
+      x.set(0);
+      y.set(0);
+    },
+  };
+}

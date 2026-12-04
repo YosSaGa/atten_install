@@ -117,7 +117,7 @@ export function Header() {
 
           <div className="header-actions">
             <LanguageSwitch />
-            <a className="btn btn--navy btn--sm header-cta" href="#download">
+            <a className="btn btn--teal btn--sm header-cta" href="#download">
               <ArrowDownToLine size={16} strokeWidth={2.2} />
               <span>{t('nav.cta')}</span>
             </a>
@@ -177,7 +177,7 @@ export function Header() {
                 </motion.a>
               ))}
             </motion.nav>
-            <a className="btn btn--navy mobile-menu-cta" href="#download" onClick={() => setOpen(false)}>
+            <a className="btn btn--teal mobile-menu-cta" href="#download" onClick={() => setOpen(false)}>
               <ArrowDownToLine size={18} />
               {t('nav.cta')}
             </a>

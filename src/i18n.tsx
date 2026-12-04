@@ -40,6 +40,8 @@ const th = {
   'hero.factAndroid': 'Android APK',
   'hero.factAccount': 'ต้องมีบัญชีบริษัท',
   'hero.factVersion': 'เวอร์ชัน',
+  'hero.scroll': 'เลื่อนดู',
+  'hero.demo': 'ข้อมูลตัวอย่าง',
 
   'features.eyebrow': 'ฟีเจอร์หลัก',
   'features.title': 'สิ่งที่ทำได้ในแอป',
@@ -176,6 +178,8 @@ const en: Dict = {
   'hero.factAndroid': 'Android APK',
   'hero.factAccount': 'Company account required',
   'hero.factVersion': 'Version',
+  'hero.scroll': 'Scroll',
+  'hero.demo': 'Demo data',
 
   'features.eyebrow': 'Core features',
   'features.title': 'What the app handles',
@@ -309,6 +313,8 @@ const ms: Dict = {
   'hero.factAndroid': 'Android APK',
   'hero.factAccount': 'Akaun syarikat diperlukan',
   'hero.factVersion': 'Versi',
+  'hero.scroll': 'Tatal ke bawah',
+  'hero.demo': 'Data demo',
 
   'features.eyebrow': 'Ciri utama',
   'features.title': 'Apa yang aplikasi uruskan',

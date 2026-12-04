@@ -4,6 +4,7 @@ import { useLanguage } from '../i18n';
 import { useReveal } from '../motion';
 import { AnimatedText } from './AnimatedText';
 import { useVersion } from '../version';
+import { SectionKicker } from './SectionKicker';
 
 type Req = {
   icon: typeof Smartphone;
@@ -67,6 +68,7 @@ export function Requirements() {
         <div className="requirements-grid">
           <div>
             <motion.div {...head}>
+              <SectionKicker index="05" />
               <p className="eyebrow">{t('requirements.eyebrow')}</p>
               <h2 className="display">
                 <AnimatedText text={t('requirements.title')} />

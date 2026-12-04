@@ -1,6 +1,6 @@
 .section {
   position: relative;
-  padding: clamp(64px, 8vw, 96px) 0;
+  padding: clamp(72px, 9vw, 112px) 0;
 }
 
 .section-head {
@@ -13,6 +13,52 @@
 
 .section-head h2 {
   max-width: 15ch;
+}
+
+.section-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: var(--muted);
+}
+
+.section-kicker-num {
+  color: var(--teal-ink);
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  line-height: 1;
+}
+
+.section-kicker-rule {
+  flex: 1;
+  max-width: 120px;
+  height: 1px;
+  background: var(--border);
+  transform-origin: 0 50%;
+}
+
+.section-kicker-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--teal);
+  box-shadow: 0 0 0 3px rgba(47, 220, 193, 0.14);
+}
+
+.screens .section-kicker,
+.install .section-kicker {
+  color: #91aab6;
+}
+
+.screens .section-kicker-num,
+.install .section-kicker-num {
+  color: var(--teal);
+}
+
+.screens .section-kicker-rule {
+  background: rgba(255, 255, 255, 0.16);
 }
 
 /* ---------- Features ---------- */
@@ -41,10 +87,11 @@
   flex-direction: column;
   min-height: 0;
   overflow: hidden;
-  padding: 22px;
+  padding: 24px;
   border: 1px solid var(--border);
-  border-radius: var(--radius-card);
-  background: var(--surface);
+  border-radius: 22px;
+  background: linear-gradient(180deg, #ffffff, #fbfdfd);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 20px 40px -34px rgba(10, 37, 52, 0.35);
   transform-origin: 50% 0;
   backface-visibility: hidden;
   transition:
@@ -67,8 +114,8 @@
 }
 
 .feature-card:hover {
-  border-color: #c6d9e0;
-  box-shadow: 0 22px 44px -30px rgba(16, 45, 64, 0.45);
+  border-color: #bcd3db;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 30px 56px -34px rgba(10, 37, 52, 0.48);
 }
 
 .feature-card:hover::after {
@@ -76,7 +123,7 @@
 }
 
 .feature-card:hover .feature-icon {
-  transform: scale(1.04);
+  transform: scale(1.06) rotate(-3deg);
 }
 
 .feature-top {
@@ -212,6 +259,7 @@
   margin: 0 9px 9px;
   border-radius: var(--radius-pill);
   background: #e9f0f2;
+  transform-origin: 0 50%;
 }
 
 .fv-pay {
@@ -240,7 +288,7 @@
   width: 64%;
   height: 100%;
   border-radius: var(--radius-pill);
-  background: linear-gradient(90deg, #1cae9c, #32d5c0);
+  background: linear-gradient(90deg, #1cae9c, #2fdcc1);
 }
 
 .fv-pay-note {
@@ -301,7 +349,132 @@
 /* ---------- Screens ---------- */
 
 .screens {
-  background: linear-gradient(180deg, transparent, rgba(223, 232, 236, 0.34) 48%, transparent);
+  overflow: hidden;
+  background: var(--navy-deep);
+  color: var(--ink-light);
+}
+
+.screens::before {
+  content: '';
+  position: absolute;
+  top: -26%;
+  right: -10%;
+  width: min(760px, 70vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(47, 220, 193, 0.14), transparent 66%);
+  pointer-events: none;
+}
+
+.screens::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 88px 88px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000, transparent 75%);
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000, transparent 75%);
+  pointer-events: none;
+}
+
+.screens .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.screens .display {
+  color: #f4fafc;
+}
+
+.screens .eyebrow {
+  color: #9db7c2;
+}
+
+.screens .section-lead {
+  color: #a6bdc7;
+}
+
+.screen-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 28px);
+  align-items: start;
+}
+
+.screen-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.screen-ghost {
+  position: absolute;
+  top: -26px;
+  left: 50%;
+  color: rgba(255, 255, 255, 0.035);
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(6rem, 9vw, 9rem);
+  letter-spacing: 0.02em;
+  line-height: 1;
+  transform: translateX(-50%);
+  pointer-events: none;
+  user-select: none;
+}
+.screen-card .phone {
+  box-shadow: 0 46px 90px -44px rgba(0, 0, 0, 0.95);
+  transition:
+    transform 0.5s var(--ease),
+    box-shadow 0.5s var(--ease);
+}
+
+@media (hover: hover) {
+  .screen-card:hover .phone {
+    transform: translateY(-8px) rotate(-0.6deg);
+    box-shadow:
+      0 60px 110px -44px rgba(0, 0, 0, 1),
+      0 0 60px -20px rgba(47, 220, 193, 0.35);
+  }
+}
+
+.screen-step {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 250px;
+}
+
+.screen-num {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(47, 220, 193, 0.45);
+  border-radius: 50%;
+  background: rgba(47, 220, 193, 0.08);
+  color: var(--teal);
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.screen-step h3 {
+  color: #e9f3f6;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+@media (min-width: 901px) {
+  .screen-card:nth-child(even) {
+    margin-top: 30px;
+  }
 }
 
 /* ---------- FAQ layout ---------- */
@@ -333,92 +506,47 @@
   margin-top: 6px;
 }
 
-.screen-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(16px, 2.4vw, 28px);
-  align-items: start;
-}
-
-.screen-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
-}
-
-.screen-card .phone {
-  transition:
-    transform 0.5s var(--ease),
-    box-shadow 0.5s var(--ease);
-}
-
-@media (hover: hover) {
-  .screen-card:hover .phone {
-    transform: translateY(-6px);
-    box-shadow:
-      0 54px 100px -44px rgba(10, 35, 50, 0.72),
-      inset 0 0 0 1px rgba(255, 255, 255, 0.18),
-      inset 0 1px 0 rgba(255, 255, 255, 0.32);
-  }
-}
-
-.screen-step {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  max-width: 250px;
-}
-
-.screen-num {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: var(--navy);
-  color: var(--ink-light);
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 12px;
-  letter-spacing: 0.08em;
-}
-
-.screen-step h3 {
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.35;
-}
-
 /* ---------- Install ---------- */
 
 .install {
   position: relative;
   overflow: hidden;
-  padding: clamp(64px, 8vw, 100px) 0;
-  background: var(--navy);
-  color: var(--ink-light);
+  padding: clamp(72px, 9vw, 112px) 0;
+  border-top: 1px solid var(--border);
+  background: var(--canvas);
+  color: var(--navy);
+}
+
+.install .section-kicker {
+  color: var(--muted);
+}
+
+.install .section-kicker-num {
+  color: var(--teal-ink);
+}
+
+.install .section-kicker-rule {
+  background: var(--border);
 }
 
 .install-glow {
   position: absolute;
-  top: -220px;
-  right: -160px;
-  width: 620px;
-  height: 620px;
+  top: -240px;
+  right: -180px;
+  width: 640px;
+  height: 640px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(50, 213, 192, 0.2), transparent 64%);
+  background: radial-gradient(circle, rgba(47, 220, 193, 0.16), transparent 64%);
   pointer-events: none;
 }
 
 .install-compass {
   position: absolute;
-  right: -130px;
-  bottom: -220px;
-  width: 540px;
-  height: 540px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  right: -150px;
+  bottom: -240px;
+  width: 560px;
+  height: 560px;
+  border: 1px solid rgba(10, 37, 52, 0.08);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -428,7 +556,7 @@
   content: '';
   position: absolute;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(10, 37, 52, 0.06);
 }
 
 .install-compass::before {
@@ -450,32 +578,22 @@
   grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
   align-items: end;
   gap: 28px 56px;
-  margin-bottom: clamp(36px, 5vw, 56px);
+  margin-bottom: clamp(40px, 5vw, 60px);
 }
 
 .install-head h2 {
-  color: var(--ink-light);
+  color: var(--navy);
 }
 
 .install-head > p {
-  color: var(--ink-soft);
+  color: var(--muted);
   font-size: 14.5px;
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
 .install-track {
   position: relative;
-  padding-top: 10px;
-}
-
-.route-line {
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 0;
-  width: 100%;
-  height: 44px;
-  pointer-events: none;
+  padding-top: 4px;
 }
 
 .install-grid {
@@ -483,14 +601,59 @@
   z-index: 1;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(24px, 4vw, 56px);
+  gap: clamp(14px, 2vw, 22px);
+}
+
+.install-reveal {
+  display: flex;
+  min-width: 0;
+}
+
+.install-reveal > .install-step {
+  flex: 1;
+}
+
+.install-step {
+  position: relative;
+  overflow: hidden;
+  padding: 26px 24px 26px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: 0 20px 44px -40px rgba(10, 37, 52, 0.45);
+  transition:
+    transform 0.32s var(--ease),
+    border-color 0.32s ease,
+    box-shadow 0.32s ease;
+}
+
+.install-step::before {
+  content: attr(data-step);
+  position: absolute;
+  top: 4px;
+  right: 16px;
+  color: rgba(10, 37, 52, 0.05);
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(4.6rem, 7vw, 6.6rem);
+  letter-spacing: 0.02em;
+  line-height: 1;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .install-step:hover {
+    transform: translateY(-5px);
+    border-color: #bcd4dc;
+    box-shadow: 0 30px 56px -40px rgba(10, 37, 52, 0.55);
+  }
 }
 
 .install-step-top {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 }
 
 .install-num {
@@ -500,14 +663,13 @@
   place-items: center;
   width: 44px;
   height: 44px;
-  border: 1px solid rgba(50, 213, 192, 0.5);
   border-radius: 50%;
   background: var(--navy);
   color: var(--teal);
   font-family: 'Bebas Neue', sans-serif;
   font-size: 16px;
   letter-spacing: 0.08em;
-  box-shadow: 0 0 0 8px var(--navy);
+  box-shadow: 0 0 0 7px var(--surface);
 }
 
 .install-icon {
@@ -515,31 +677,33 @@
   place-items: center;
   width: 44px;
   height: 44px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(47, 220, 193, 0.26);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.06);
-  color: #8feadc;
+  background: var(--teal-pale);
+  color: var(--teal-ink);
   transition: transform 0.4s var(--ease), background-color 0.25s ease;
 }
 
 @media (hover: hover) {
   .install-step:hover .install-icon {
     transform: translateY(-3px) rotate(-4deg);
-    background: rgba(50, 213, 192, 0.14);
+    background: #d2f6f0;
   }
 }
 
 .install-step h3 {
+  position: relative;
   margin-bottom: 8px;
-  color: var(--ink-light);
+  color: var(--navy);
   font-size: 18px;
   font-weight: 600;
   line-height: 1.35;
 }
 
 .install-step p {
+  position: relative;
   max-width: 32ch;
-  color: var(--ink-soft);
+  color: var(--muted);
   font-size: 13.5px;
   line-height: 1.65;
 }
