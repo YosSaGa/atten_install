@@ -435,6 +435,7 @@ function readStoredLang(): Lang {
 
 type LanguageValue = {
   lang: Lang;
+  languageChanged: boolean;
   setLang: (lang: Lang) => void;
   t: (key: keyof Dict) => string;
 };
@@ -443,6 +444,7 @@ const LanguageContext = createContext<LanguageValue | null>(null);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>(readStoredLang);
+  const [languageChanged, setLanguageChanged] = useState(false);
 
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -464,12 +466,16 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const value = useMemo<LanguageValue>(
     () => ({
       lang,
+      languageChanged,
       setLang: (next) => {
-        if (langs.includes(next)) setLangState(next);
+        if (langs.includes(next) && next !== lang) {
+          setLanguageChanged(true);
+          setLangState(next);
+        }
       },
       t,
     }),
-    [lang, t],
+    [lang, languageChanged, t],
   );
 
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;

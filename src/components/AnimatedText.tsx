@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { EASE } from '../motion';
+import { useLanguage } from '../i18n';
 
 type Props = {
   text: string;
@@ -33,10 +34,12 @@ export function AnimatedText({
   variant = 'display',
 }: Props) {
   const reduce = useReducedMotion();
+  const { languageChanged } = useLanguage();
   const Root = as === 'p' ? motion.p : motion.span;
 
-  if (reduce) {
-    return <Root className={className}>{text}</Root>;
+  if (reduce || languageChanged) {
+    const Text = as;
+    return <Text className={className}>{text}</Text>;
   }
 
   const display = variant === 'display';
