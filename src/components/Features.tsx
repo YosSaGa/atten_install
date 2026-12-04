@@ -106,7 +106,7 @@ function PdfVisual() {
 
 function FeatureCard({ feature, index }: { feature: Feature; index: number }) {
   const Icon = feature.icon;
-  const reveal = useReveal({ delay: index * 0.08, y: 30, rotateX: 7, amount: 0.2 });
+  const reveal = useReveal({ delay: index * 0.1, y: 55, scale: 0.94, amount: 0.2 });
   const tilt = useTilt(5);
 
   return (

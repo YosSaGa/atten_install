@@ -21,7 +21,7 @@ function ScreenCard({
   title: string;
   index: number;
 }) {
-  const reveal = useReveal({ delay: index * 0.09, y: 34, scale: 0.97, amount: 0.15 });
+  const reveal = useReveal({ delay: index * 0.12, y: 65, scale: 0.92, amount: 0.15 });
 
   return (
     <motion.article className="screen-card" {...reveal}>

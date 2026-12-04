@@ -129,9 +129,9 @@ export function Hero() {
         <motion.div
           ref={visualRef}
           className="hero-visual"
-          initial={reduce ? undefined : { opacity: 0, scale: 0.96, y: 24 }}
-          animate={reduce ? undefined : { opacity: 1, scale: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.18, ease }}
+          initial={reduce ? undefined : { opacity: 0, scale: 0.86, y: 64, rotate: 4 }}
+          animate={reduce ? undefined : { opacity: 1, scale: 1, y: 0, rotate: 0 }}
+          transition={{ duration: 1.15, delay: 0.15, ease }}
         >
           <span className="hero-glow-phone" aria-hidden="true" />
           <motion.span

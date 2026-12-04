@@ -473,4 +473,13 @@
   .feature-card:hover {
     transform: none;
   }
+
+  .feature-card:hover > [class^='fv-'],
+  .screen-card:hover .phone {
+    transform: none;
+  }
+
+  .screen-card:hover .screen-ghost {
+    transform: translateX(-50%);
+  }
 }

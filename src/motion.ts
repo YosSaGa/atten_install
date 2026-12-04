@@ -58,7 +58,7 @@ export function useReveal({
       ...(blur ? { filter: 'blur(0px)' } : {}),
     },
     viewport: { once, amount, margin: '0px 0px -8% 0px' },
-    transition: { duration: 0.7, delay, ease: EASE },
+    transition: { duration: 0.85, delay, ease: EASE },
   };
 }
 
