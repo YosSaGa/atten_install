@@ -96,7 +96,7 @@ Get-ChildItem "$root\public\downloads\*.apk" | ForEach-Object {
 แก้ทีละรายการ:
 
 - `version` เช่น `"1.1.0"`
-- `versionCode` ต้องเพิ่มขึ้นทุกครั้งที่ปล่อย (ห้ามซ้ำ)
+- `versionCode` ระบุรหัสจาก APK หลัก arm64-v8a; Flutter split APK กำหนดรหัสของแต่ละ ABI ต่างกัน ให้ตรวจจากไฟล์จริงและเพิ่มรหัสสำหรับรุ่นใหม่ก่อนเผยแพร่
 - `releaseDate` รูปแบบ `YYYY-MM-DD`
 - `releaseNotes` รายการสั้น ๆ ภาษาที่ใช้บนหน้าเว็บ
 - `sizeBytes` และ `sha256` ของแต่ละ ABI จากข้อ 5.2
