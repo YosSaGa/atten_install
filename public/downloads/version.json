@@ -6,30 +6,30 @@
     "minAndroid":  "7.0",
     "mandatory":  false,
     "releaseNotes":  [
-                         "Adds read-only job history detail screen with submitted report text and zoomable photo gallery.",
-                         "Adds check-in and check-out photos to work reports."
+                         "Adds check-in and check-out photos to work reports.",
+                         "Improves account security and recovery for leave requests and reports."
                      ],
     "downloads":  [
                       {
                           "abi":  "arm64-v8a",
                           "label":  "มือถือรุ่นใหม่ (แนะนำ)",
                           "file":  "downloads/app-arm64-v8a-release.apk",
-                          "sizeBytes":  24181713,
-                          "sha256":  "23bc473feadcab6ef3a3011741507d21311d3f9440f4b10e1904dfcdfd020ce7"
+                          "sizeBytes":  24181777,
+                          "sha256":  "71b8897f857cb21ed1aab948edeba8a772ca21b0c82b7f02677b706174da1302"
                       },
                       {
                           "abi":  "armeabi-v7a",
                           "label":  "มือถือรุ่นเก่า (32-bit)",
                           "file":  "downloads/app-armeabi-v7a-release.apk",
-                          "sizeBytes":  22378053,
-                          "sha256":  "978d3339d86f5438ecf253339aba303b15c456f5dfe96ab7dc36166d8abddbeb"
+                          "sizeBytes":  22361733,
+                          "sha256":  "182a84f01e1dab4d64533cc881374042ce984032f4230201a59940cb3dd10a3a"
                       },
                       {
                           "abi":  "x86_64",
                           "label":  "Emulator เท่านั้น",
                           "file":  "downloads/app-x86_64-release.apk",
-                          "sizeBytes":  25705427,
-                          "sha256":  "9066e35e8940722f16c74bd4b20783b135fc8a0ec1d6a681866f5eded1aa6ec3"
+                          "sizeBytes":  25705491,
+                          "sha256":  "47986f201ba680b16f7c0d7621922f7470c95165ecc4b00b7c9fd44a1849da26"
                       }
                   ]
 }
