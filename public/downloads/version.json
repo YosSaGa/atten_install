@@ -6,6 +6,7 @@
     "minAndroid":  "7.0",
     "mandatory":  false,
     "releaseNotes":  [
+                         "Adds beta/trial disclaimer notice on Pay Estimate and Pay Simulator screens.",
                          "Adds check-in and check-out photos to work reports.",
                          "Improves account security and recovery for leave requests and reports."
                      ],
@@ -15,21 +16,21 @@
                           "label":  "มือถือรุ่นใหม่ (แนะนำ)",
                           "file":  "downloads/app-arm64-v8a-release.apk",
                           "sizeBytes":  24181777,
-                          "sha256":  "71b8897f857cb21ed1aab948edeba8a772ca21b0c82b7f02677b706174da1302"
+                          "sha256":  "627f57cb74d1830d9e83ddb185f86cd885cf3a81de2b5fe1d640baa9228f5e86"
                       },
                       {
                           "abi":  "armeabi-v7a",
                           "label":  "มือถือรุ่นเก่า (32-bit)",
                           "file":  "downloads/app-armeabi-v7a-release.apk",
                           "sizeBytes":  22361733,
-                          "sha256":  "182a84f01e1dab4d64533cc881374042ce984032f4230201a59940cb3dd10a3a"
+                          "sha256":  "6cf2a435dfbf5ff1783d25ed92e5fbbb59374864759b2822a8af4b4bc6bfe215"
                       },
                       {
                           "abi":  "x86_64",
                           "label":  "Emulator เท่านั้น",
                           "file":  "downloads/app-x86_64-release.apk",
                           "sizeBytes":  25705491,
-                          "sha256":  "47986f201ba680b16f7c0d7621922f7470c95165ecc4b00b7c9fd44a1849da26"
+                          "sha256":  "038fe7f0b18d5544fa7d8c0691db8913ea9c08f09bd4ed7ed35470be758af5d6"
                       }
                   ]
 }
