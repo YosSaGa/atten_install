@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/Android-7.0%2B-0F766E?style=flat-square&amp;logo=android&amp;logoColor=white" alt="Android 7.0 or newer" />
     <img src="https://img.shields.io/badge/Language-EN_%2F_TH_%2F_MS-0F766E?style=flat-square" alt="English, Thai and Bahasa Melayu" />
   </p>
-  <p><a href="#the-portal">The portal</a> &nbsp;·&nbsp; <a href="#from-visit-to-sign-in">Install flow</a> &nbsp;·&nbsp; <a href="#how-it-works">How it works</a> &nbsp;·&nbsp; <a href="#getting-started">Getting started</a> &nbsp;·&nbsp; <a href="#project-guide">Project guide</a></p>
+  <p><a href="#the-portal">The portal</a> &nbsp;·&nbsp; <a href="#from-visit-to-sign-in">Install flow</a> &nbsp;·&nbsp; <a href="#how-it-works">How it works</a> &nbsp;·&nbsp; <a href="#project-guide">Project guide</a></p>
 </div>
 
 ---
@@ -55,23 +55,6 @@ Cirrus EMS helps employees manage attendance and field work. This website introd
 The frontend reads [`public/downloads/version.json`](public/downloads/version.json) for release information and APK paths. A download is shown as available when its entry contains a positive file size and a SHA-256 value. **Publishers must verify that this metadata matches the actual APK**; the website does not calculate or verify the checksum itself.
 
 This repository contains the installation website and its distribution files. The [mobile app](https://github.com/YosSaGa/cirrus-ems-app) and its backend are separate projects.
-
-## Getting started
-
-**Requirements:** Node.js `^20.19.0` or `>=22.12.0` and npm.
-
-```sh
-npm ci
-npm run dev
-```
-
-Open the local URL shown by Vite. To check and build the site:
-
-```sh
-npm run typecheck  # Check TypeScript
-npm run build      # Type-check and build into dist/
-npm run preview    # Preview the production build
-```
 
 ## Project guide
 
