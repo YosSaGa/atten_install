@@ -1,29 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Cirrus EMS installation portal</title>
-  <desc id="desc">A navy and teal banner for the Cirrus EMS Android installation portal.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 540" role="img" aria-labelledby="title desc">
+  <title id="title">Cirrus EMS — Android installation portal</title>
+  <desc id="desc">A navy and teal banner showing the Cirrus EMS portal and an illustrated Android interface.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#061a26"/><stop offset="1" stop-color="#123c4a"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#32d5c0" stop-opacity=".24"/><stop offset="1" stop-color="#32d5c0" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#b7e8e2" stroke-opacity=".07"/></pattern>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061721"/><stop offset="1" stop-color="#123d4b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#32d5c0" stop-opacity=".3"/><stop offset="1" stop-color="#32d5c0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="a" x2="1" y2="1"><stop stop-color="#78f4dc"/><stop offset="1" stop-color="#12aa9b"/></linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#a6e9df" stroke-opacity=".08"/></pattern>
   </defs>
-  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="20" fill="url(#grid)"/>
-  <circle cx="950" cy="155" r="245" fill="url(#glow)"/>
-  <text x="64" y="79" fill="#59dfcc" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">CIRRUS MARINE GROUP</text>
-  <text x="64" y="162" fill="#f4fbfb" font-family="Arial,sans-serif" font-size="70" font-weight="700" letter-spacing="-2">Cirrus EMS</text>
-  <text x="67" y="206" fill="#bdd4d9" font-family="Arial,sans-serif" font-size="23">Android installation portal</text>
-  <rect x="65" y="251" width="166" height="40" rx="20" fill="#32d5c0"/>
-  <text x="148" y="277" text-anchor="middle" fill="#092a34" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">GET STARTED</text>
-  <circle cx="954" cy="180" r="132" fill="none" stroke="#4ee1ca" stroke-opacity=".25" stroke-dasharray="5 7"/>
-  <rect x="874" y="45" width="160" height="270" rx="24" fill="#092534" stroke="#b2eee4" stroke-opacity=".4" stroke-width="3"/>
-  <rect x="883" y="55" width="142" height="250" rx="16" fill="#edf7f6"/>
-  <rect x="920" y="62" width="68" height="9" rx="4.5" fill="#092534"/>
-  <text x="897" y="98" fill="#173c4a" font-family="Arial,sans-serif" font-size="13" font-weight="700">Attendance</text>
-  <rect x="895" y="110" width="118" height="105" rx="12" fill="#102f3e"/>
-  <text x="906" y="134" fill="#cce3e3" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">CIRRUS EMS</text>
-  <circle cx="954" cy="170" r="28" fill="#32d5c0"/>
-  <path d="M944 170l7 7 14-15" fill="none" stroke="#0c3941" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="895" y="226" width="118" height="9" rx="4.5" fill="#c9dddf"/>
-  <rect x="895" y="243" width="92" height="9" rx="4.5" fill="#d9e8e8"/>
-  <rect x="895" y="260" width="106" height="9" rx="4.5" fill="#d9e8e8"/>
+  <rect width="1440" height="540" rx="24" fill="url(#bg)"/>
+  <rect width="1440" height="540" rx="24" fill="url(#grid)"/>
+  <circle cx="1110" cy="260" r="330" fill="url(#glow)"/>
+  <text x="72" y="76" fill="#7df4df" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">CIRRUS MARINE GROUP   /   EMPLOYEE OPERATIONS</text>
+  <path d="M72 99H698" stroke="#a9eee4" stroke-opacity=".25"/>
+  <text x="69" y="206" fill="#f4ffff" font-family="Arial,sans-serif" font-size="94" font-weight="800" letter-spacing="-4">CIRRUS EMS</text>
+  <text x="75" y="253" fill="#32d5c0" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="3">ANDROID INSTALLATION PORTAL</text>
+  <text x="75" y="324" fill="#c6dadc" font-family="Arial,sans-serif" font-size="25">From the field to the finish line.</text>
+  <text x="75" y="362" fill="#9fbac0" font-family="Arial,sans-serif" font-size="21">Discover the app. Download your build. Get to work.</text>
+  <rect x="74" y="411" width="175" height="46" rx="23" fill="#32d5c0"/>
+  <text x="161" y="441" text-anchor="middle" fill="#092a34" font-family="Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="1">READY TO GO  ↗</text>
+  <text x="281" y="440" fill="#a9c7cc" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">ANDROID 7.0+  /  EN · TH · MS</text>
+  <circle cx="1101" cy="270" r="203" fill="none" stroke="#52e3cd" stroke-opacity=".26" stroke-dasharray="5 9"/>
+  <circle cx="1101" cy="270" r="166" fill="none" stroke="#52e3cd" stroke-opacity=".12"/>
+  <rect x="1012" y="54" width="180" height="415" rx="29" fill="#061b26" stroke="#9de6de" stroke-opacity=".55" stroke-width="3"/>
+  <rect x="1022" y="64" width="160" height="395" rx="20" fill="#edf7f6"/>
+  <rect x="1067" y="73" width="70" height="11" rx="5.5" fill="#061b26"/>
+  <text x="1036" y="113" fill="#173c4a" font-family="Arial,sans-serif" font-size="15" font-weight="700">Attendance</text>
+  <rect x="1035" y="127" width="134" height="166" rx="12" fill="#103344"/>
+  <text x="1047" y="149" fill="#a8c9cc" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.2">CIRRUS EMS  /  TODAY</text>
+  <text x="1047" y="179" fill="#f4ffff" font-family="Arial,sans-serif" font-size="26" font-weight="700">08:00</text>
+  <circle cx="1102" cy="238" r="34" fill="url(#a)"/>
+  <path d="M1090 238l8 8 16-19" fill="none" stroke="#0c3941" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1035" y="305" width="134" height="101" rx="10" fill="#fff"/>
+  <text x="1047" y="328" fill="#153d4b" font-family="Arial,sans-serif" font-size="11" font-weight="700">Today's timeline</text>
+  <circle cx="1051" cy="345" r="5" fill="#32d5c0"/><rect x="1063" y="341" width="71" height="7" rx="3" fill="#cbdfe0"/>
+  <circle cx="1051" cy="365" r="5" fill="#dceaea"/><rect x="1063" y="361" width="54" height="7" rx="3" fill="#dceaea"/>
+  <circle cx="1051" cy="385" r="5" fill="#dceaea"/><rect x="1063" y="381" width="65" height="7" rx="3" fill="#dceaea"/>
+  <rect x="920" y="154" width="128" height="44" rx="10" fill="#173f4a" stroke="#87e8db" stroke-opacity=".4"/>
+  <circle cx="939" cy="176" r="5" fill="#32d5c0"/><text x="952" y="181" fill="#e4f8f5" font-family="Arial,sans-serif" font-size="12" font-weight="700">PHOTO + GPS</text>
+  <rect x="1163" y="338" width="137" height="44" rx="10" fill="#173f4a" stroke="#87e8db" stroke-opacity=".4"/>
+  <circle cx="1182" cy="360" r="5" fill="#32d5c0"/><text x="1195" y="365" fill="#e4f8f5" font-family="Arial,sans-serif" font-size="12" font-weight="700">ANDROID APK</text>
+  <text x="75" y="508" fill="#739ca3" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">ATTENDANCE    /    FIELD WORK    /    REPORTS    /    LEAVE</text>
 </svg>

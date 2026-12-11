@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 340" role="img" aria-labelledby="title desc">
+  <title id="title">From visit to sign-in</title>
+  <desc id="desc">Four steps: explore the portal, download an Android APK, allow installation, and sign in.</desc>
+  <rect width="1440" height="340" rx="22" fill="#0a2532"/>
+  <text x="50" y="56" fill="#8debdc" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">THE JOURNEY</text>
+  <text x="50" y="100" fill="#f0faf9" font-family="Arial,sans-serif" font-size="30" font-weight="700">From portal to first sign-in</text>
+  <path d="M120 200H1320" stroke="#4b8d88" stroke-width="2" stroke-dasharray="5 9"/>
+  <g font-family="Arial,sans-serif">
+    <g transform="translate(50 143)"><rect width="310" height="150" rx="14" fill="#123947" stroke="#2c6670"/><text x="22" y="35" fill="#60e6d0" font-size="13" font-weight="700">01 / DISCOVER</text><text x="22" y="76" fill="#fff" font-size="22" font-weight="700">Explore the app</text><text x="22" y="110" fill="#adc8cc" font-size="15">Features, screens and guidance</text></g>
+    <g transform="translate(393 143)"><rect width="310" height="150" rx="14" fill="#123947" stroke="#2c6670"/><text x="22" y="35" fill="#60e6d0" font-size="13" font-weight="700">02 / DOWNLOAD</text><text x="22" y="76" fill="#fff" font-size="22" font-weight="700">Choose an APK</text><text x="22" y="110" fill="#adc8cc" font-size="15">Select the build for your device</text></g>
+    <g transform="translate(736 143)"><rect width="310" height="150" rx="14" fill="#123947" stroke="#2c6670"/><text x="22" y="35" fill="#60e6d0" font-size="13" font-weight="700">03 / INSTALL</text><text x="22" y="76" fill="#fff" font-size="22" font-weight="700">Allow this source</text><text x="22" y="110" fill="#adc8cc" font-size="15">Follow Android's install prompt</text></g>
+    <g transform="translate(1079 143)"><rect width="310" height="150" rx="14" fill="#18535a" stroke="#42c4b3"/><text x="22" y="35" fill="#8df6e1" font-size="13" font-weight="700">04 / GET STARTED</text><text x="22" y="76" fill="#fff" font-size="22" font-weight="700">Sign in</text><text x="22" y="110" fill="#d3efeb" font-size="15">Use your company account</text></g>
+  </g>
+</svg>

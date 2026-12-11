@@ -1,17 +1,17 @@
-# ภาพรวมเว็บไซต์ Cirrus EMS
+# Cirrus EMS Website Overview
 
-เว็บไซต์นี้เป็นหน้าแนะนำและดาวน์โหลดแอป Cirrus EMS สำหรับพนักงานของ Cirrus Marine Group ช่วยให้ผู้ใช้เข้าใจความสามารถของแอปและติดตั้งบนอุปกรณ์ Android ได้ด้วยตนเอง
+The Cirrus EMS website introduces the employee app and distributes its Android installation files. It helps Cirrus Marine Group employees understand the app, choose an appropriate APK, and follow the installation steps.
 
-## เนื้อหาบนเว็บไซต์
+## What the website includes
 
-- แนะนำการลงเวลาพร้อมรูปภาพและพิกัด การทำงานของช่าง รายงานและประมาณการค่าแรง รวมถึงคำขอลาและ PDF
-- แสดงภาพตัวอย่างหน้าจอและลำดับการใช้งานของแอป
-- อธิบายขั้นตอนดาวน์โหลด ติดตั้ง และเข้าสู่ระบบ พร้อมข้อกำหนดของอุปกรณ์และคำถามที่พบบ่อย
-- ให้ดาวน์โหลด APK ตามสถาปัตยกรรมอุปกรณ์ พร้อมแสดงเวอร์ชัน ขนาดไฟล์ และ SHA-256
-- รองรับภาษาอังกฤษ ไทย และ Bahasa Melayu รวมถึงการแสดงผลบนมือถือและการตั้งค่าลดการเคลื่อนไหว
+- An overview of photo and GPS attendance, technician workflows, work reports, pay estimates, leave requests, and PDF export.
+- Illustrated app screens and a walkthrough of the field-work flow.
+- Installation instructions, device requirements, and answers to common questions.
+- APK download choices for different device architectures, with release information, file size, and SHA-256 values.
+- English, Thai, and Bahasa Melayu, responsive layouts, and reduced-motion support.
 
-## ขอบเขต
+## Scope and release data
 
-เว็บไซต์เป็น frontend สำหรับแนะนำและแจกจ่ายไฟล์ติดตั้ง ไม่ได้เป็นตัวแอป Flutter หรือระบบ backend ผู้ใช้ต้องมีบัญชีบริษัทเพื่อเข้าใช้งานแอป ค่าแรงที่แสดงในแอปเป็นเพียงการประมาณการ และแอปไม่ได้ทำงานแบบออฟไลน์เต็มรูปแบบ
+This repository contains the installation website and distribution files, not the Flutter application or the backend. The app requires a company account. Pay figures are estimates, and the app is not fully offline.
 
-ข้อมูลดาวน์โหลดอ่านจาก [`public/downloads/version.json`](../public/downloads/version.json) โดยเว็บไซต์พิจารณาว่ารายการพร้อมแสดงปุ่มดาวน์โหลดเมื่อมีขนาดไฟล์มากกว่าศูนย์และมีค่า SHA-256 การเผยแพร่จึงต้องตรวจสอบให้ข้อมูลตรงกับไฟล์จริงตาม [คู่มือ Build และเผยแพร่](../BUILD.md)
+The portal reads [`public/downloads/version.json`](../public/downloads/version.json). It considers an entry available when its file size is greater than zero and its SHA-256 field is nonempty; it does not verify those values against the APK. Publishers should check the actual files and checksums using the [build and release guide](../BUILD.md).
