@@ -170,7 +170,7 @@ const en: Dict = {
   'nav.cta': 'Download',
 
   'hero.eyebrow': 'Cirrus Marine Group · Internal app',
-  'hero.title': 'Attendance and field work, in one app.',
+  'hero.title': 'Attendance and field work in one app.',
   'hero.lead':
     'Cirrus EMS brings photo and GPS attendance, technician jobs, work reports, pay estimates and leave requests together for Cirrus Marine Group staff.',
   'hero.primary': 'Download APK',

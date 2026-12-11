@@ -13,11 +13,26 @@ type Props = {
 };
 
 function segment(text: string): string[] {
-  if (typeof Intl !== 'undefined' && 'Segmenter' in Intl) {
-    const segmenter = new Intl.Segmenter(undefined, { granularity: 'word' });
-    return [...segmenter.segment(text)].map((part) => part.segment);
+  const raw =
+    typeof Intl !== 'undefined' && 'Segmenter' in Intl
+      ? [...new Intl.Segmenter(undefined, { granularity: 'word' }).segment(text)].map(
+          (part) => part.segment,
+        )
+      : text.split(/(\s+)/);
+
+  const merged: string[] = [];
+  for (const part of raw) {
+    if (
+      /^[,.;:!?)\]”’]+$/.test(part) &&
+      merged.length > 0 &&
+      !/^\s+$/.test(merged[merged.length - 1])
+    ) {
+      merged[merged.length - 1] += part;
+    } else {
+      merged.push(part);
+    }
   }
-  return text.split(/(\s+)/);
+  return merged;
 }
 
 /**
