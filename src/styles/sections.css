@@ -420,7 +420,23 @@
   color: #a6bdc7;
 }
 
+.screen-journey {
+  position: relative;
+}
+
+.screen-route {
+  position: absolute;
+  top: 15px;
+  left: 5%;
+  right: 5%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(47, 220, 193, 0.65), transparent);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
 .screen-grid {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(16px, 2.4vw, 28px);

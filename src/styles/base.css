@@ -888,6 +888,17 @@ html[lang='ms'] .hero-title {
   align-items: center;
   justify-content: center;
   min-height: clamp(460px, 44vw, 580px);
+  perspective: 1200px;
+}
+
+.hero-orbit {
+  position: absolute;
+  z-index: 1;
+  width: min(112%, 660px);
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 0 22px rgba(47, 220, 193, 0.2));
 }
 
 .hero-visual::before {
@@ -964,23 +975,6 @@ html[lang='ms'] .hero-title {
   border-left: 0;
 }
 
-.hero-scan {
-  position: absolute;
-  z-index: 1;
-  width: min(76%, 460px);
-  aspect-ratio: 1;
-  border: 1px dashed rgba(47, 220, 193, 0.42);
-  border-radius: 50%;
-  pointer-events: none;
-  animation: hero-scan-turn 38s linear 3;
-}
-
-@keyframes hero-scan-turn {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
 .hero-sweep {
   position: absolute;
   z-index: 3;
@@ -1039,6 +1033,12 @@ html[lang='ms'] .hero-title {
   z-index: 2;
   display: grid;
   place-items: center;
+  perspective: 1200px;
+}
+
+.hero-device-entrance {
+  transform-style: preserve-3d;
+  filter: drop-shadow(0 30px 38px rgba(0, 0, 0, 0.32));
 }
 
 .hero-float {

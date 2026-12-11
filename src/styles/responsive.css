@@ -30,6 +30,10 @@
 }
 
 @media (max-width: 1100px) {
+  .screen-route {
+    display: none;
+  }
+
   .hero-title {
     max-width: 16ch;
   }

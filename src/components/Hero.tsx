@@ -4,6 +4,7 @@ import { useEffect, useRef, type MouseEvent } from 'react';
 import { useLanguage } from '../i18n';
 import { useVersion } from '../version';
 import { useMagnetic } from '../motion';
+import heroOrbit from '../assets/img/hero-orbit.webp';
 import { AnimatedText } from './AnimatedText';
 import { PhoneMockup } from './PhoneMockup';
 import { Ticker } from './Ticker';
@@ -163,6 +164,15 @@ export function Hero() {
           transition={{ duration: 1.15, delay: 0.15, ease }}
         >
           <span className="hero-glow-phone" aria-hidden="true" />
+          <motion.img
+            className="hero-orbit"
+            src={heroOrbit}
+            alt=""
+            aria-hidden="true"
+            initial={reduce ? false : { opacity: 0, scale: 0.76, rotate: -28 }}
+            animate={{ opacity: 0.8, scale: 1, rotate: 0 }}
+            transition={{ duration: reduce ? 0 : 1.7, delay: 0.15, ease }}
+          />
           <motion.span
             className="hero-frame"
             aria-hidden="true"
@@ -173,20 +183,20 @@ export function Hero() {
             <i />
             <i />
           </motion.span>
-          <motion.span
-            className="hero-scan"
-            aria-hidden="true"
-            initial={reduce ? undefined : { opacity: 0 }}
-            animate={reduce ? undefined : { opacity: 1 }}
-            transition={{ duration: 1.2, delay: 0.4 }}
-          />
           <span className="hero-sweep" aria-hidden="true" />
 
           <motion.div
             className="hero-phone-wrap"
             style={reduce ? undefined : { y: phoneY, rotate: phoneTilt }}
           >
-            <PhoneMockup screen="attendance" live className="hero-phone" />
+            <motion.div
+              className="hero-device-entrance"
+              initial={reduce ? false : { rotateY: -35, rotateX: 8, scale: 0.9 }}
+              animate={{ rotateY: 0, rotateX: 0, scale: 1 }}
+              transition={{ duration: reduce ? 0 : 1.5, delay: 0.2, ease }}
+            >
+              <PhoneMockup screen="attendance" live className="hero-phone" />
+            </motion.div>
           </motion.div>
 
           <motion.span

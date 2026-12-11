@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { useLanguage } from '../i18n';
 import { useReveal } from '../motion';
 import { AnimatedText } from './AnimatedText';
@@ -44,6 +44,7 @@ function ScreenCard({
 
 export function Screens() {
   const { t } = useLanguage();
+  const reduce = useReducedMotion();
   const head = useReveal({ y: 18 });
 
   return (
@@ -60,15 +61,25 @@ export function Screens() {
           <AnimatedText as="p" className="section-lead" text={t('screens.lead')} variant="body" delay={0.15} stagger={0.012} />
         </div>
 
-        <div className="screen-grid">
-          {steps.map((step, index) => (
-            <ScreenCard
-              key={step.screen}
-              screen={step.screen}
-              title={t(step.key)}
-              index={index}
-            />
-          ))}
+        <div className="screen-journey">
+          <motion.div
+            className="screen-route"
+            aria-hidden="true"
+            initial={reduce ? false : { scaleX: 0 }}
+            whileInView={{ scaleX: 1 }}
+            viewport={{ once: true, amount: 0.8 }}
+            transition={{ duration: reduce ? 0 : 1.4, ease: [0.22, 1, 0.36, 1] }}
+          />
+          <div className="screen-grid">
+            {steps.map((step, index) => (
+              <ScreenCard
+                key={step.screen}
+                screen={step.screen}
+                title={t(step.key)}
+                index={index}
+              />
+            ))}
+          </div>
         </div>
       </div>
     </section>

@@ -234,6 +234,15 @@
   box-shadow: 0 34px 64px -44px rgba(6, 26, 38, 0.95);
 }
 
+.primary-download::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(98, 236, 216, 0.17);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
 .primary-download-glow {
   position: absolute;
   top: -100px;

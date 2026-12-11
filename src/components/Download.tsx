@@ -128,6 +128,7 @@ export function DownloadSection() {
   const shell = useReveal({ y: 30, scale: 0.985, amount: 0.15 });
   const specs = useReveal({ y: 16, delay: 0.12, amount: 0.2 });
   const notes = useReveal({ y: 16, delay: 0.18, amount: 0.2 });
+  const downloadCard = useReveal({ x: 32, y: 12, scale: 0.97, delay: 0.18, amount: 0.2 });
 
   const primary = getEntry('arm64-v8a') ?? fallbackEntries['arm64-v8a'];
   const primaryAvailable = isEntryAvailable(primary);
@@ -242,7 +243,7 @@ export function DownloadSection() {
           </div>
 
           <div className="download-actions">
-            <div className="primary-download">
+            <motion.div className="primary-download" {...downloadCard}>
               <motion.span
                 className="primary-download-glow"
                 aria-hidden="true"
@@ -283,7 +284,7 @@ export function DownloadSection() {
 
               {!primaryAvailable && <p className="primary-unavailable">{t('download.noFile')}</p>}
               <Checksum entry={primary} />
-            </div>
+            </motion.div>
 
             <div className="other-builds">
               <button
