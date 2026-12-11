@@ -1,36 +1,37 @@
 {
-    "appName":  "Cirrus EMS",
-    "version":  "1.0.0",
-    "versionCode":  2001,
-    "releaseDate":  "2026-12-08",
-    "minAndroid":  "7.0",
-    "mandatory":  false,
-    "releaseNotes":  [
-                         "Adds half-day morning and afternoon (0.5 day) leave request options.",
-                         "Adds beta/trial disclaimer notice on Pay Estimate and Pay Simulator screens.",
-                         "Adds check-in and check-out photos to work reports."
-                     ],
-    "downloads":  [
-                      {
-                          "abi":  "arm64-v8a",
-                          "label":  "มือถือรุ่นใหม่ (แนะนำ)",
-                          "file":  "downloads/app-arm64-v8a-release.apk",
-                          "sizeBytes":  24181777,
-                          "sha256":  "4371004d2de047470fbfcd4920fa1594841d16da333e279eefb21988fa46fb57"
-                      },
-                      {
-                          "abi":  "armeabi-v7a",
-                          "label":  "มือถือรุ่นเก่า (32-bit)",
-                          "file":  "downloads/app-armeabi-v7a-release.apk",
-                          "sizeBytes":  22378117,
-                          "sha256":  "a94e35804e51234b123f8df7bd13c78cf348f8cbf473cfd04d627148a4d0d877"
-                      },
-                      {
-                          "abi":  "x86_64",
-                          "label":  "Emulator เท่านั้น",
-                          "file":  "downloads/app-x86_64-release.apk",
-                          "sizeBytes":  25705491,
-                          "sha256":  "c8d1e8af06becd6d5eb30dbbf8816648c70b43f570f3bb92d3b76525926f83e8"
-                      }
-                  ]
+    "appName": "Cirrus EMS",
+    "version": "1.0.0",
+    "versionCode": 2002,
+    "releaseDate": "2026-12-11",
+    "minAndroid": "7.0",
+    "mandatory": false,
+    "releaseNotes": [
+        "Displays backend user nickname (userProfile.nickname) across Profile, Drawer, Switch Account, Work Orders, and Leave Approval.",
+        "Adds half-day morning and afternoon (0.5 day) leave request options.",
+        "Adds beta/trial disclaimer notice on Pay Estimate and Pay Simulator screens.",
+        "Adds check-in and check-out photos to work reports."
+    ],
+    "downloads": [
+        {
+            "abi": "arm64-v8a",
+            "label": "มือถือรุ่นใหม่ (แนะนำ)",
+            "file": "downloads/app-arm64-v8a-release.apk",
+            "sizeBytes": 24181917,
+            "sha256": "b680c49419bcae41f64d4516526c4925de72f2a883cbfc6d2391c084908c0450"
+        },
+        {
+            "abi": "armeabi-v7a",
+            "label": "มือถือรุ่นเก่า (32-bit)",
+            "file": "downloads/app-armeabi-v7a-release.apk",
+            "sizeBytes": 22378257,
+            "sha256": "2673b14c71e373e8891231abd31ea5d0fedd7e84ea61c038b3c30e1e72e5e147"
+        },
+        {
+            "abi": "x86_64",
+            "label": "Emulator เท่านั้น",
+            "file": "downloads/app-x86_64-release.apk",
+            "sizeBytes": 25705631,
+            "sha256": "25f777e20a91fd5f1057fba52844357cfa888ea403c4ca4425d82fdb40159a87"
+        }
+    ]
 }
