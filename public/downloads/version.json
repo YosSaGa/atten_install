@@ -1,11 +1,12 @@
 {
     "appName": "Cirrus EMS",
     "version": "1.0.0",
-    "versionCode": 2003,
+    "versionCode": 2004,
     "releaseDate": "2026-12-04",
     "minAndroid": "7.0",
     "mandatory": false,
     "releaseNotes": [
+        "Updates /work-assignments query parameter from teamMemberId to userId to match the latest EMS backend.",
         "Auto-recovers stale attendance photo references (selfieStorageKey) instead of looping on Retry.",
         "Displays backend user nickname (userProfile.nickname) across Profile, Drawer, Switch Account, Work Orders, and Leave Approval.",
         "Adds half-day morning and afternoon (0.5 day) leave request options.",
@@ -17,22 +18,22 @@
             "abi": "arm64-v8a",
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
-            "sizeBytes": 24181917,
-            "sha256": "6619f1d0892bde531e87b746de96b7f6cc92112f59058974aabb696a30906013"
+            "sizeBytes": 24181913,
+            "sha256": "8cd7d82a57af4b734faa08da6b11f65b71be83a23d47d017222af92eb8bcd4e4"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
-            "sizeBytes": 22378257,
-            "sha256": "9cf08587319f894c82745c12ab8af274923b26e696e84291b81ff0fcbc4d8c41"
+            "sizeBytes": 22378253,
+            "sha256": "92312f612d6ff9d35a6738943517198aa0d0697ba627ae8ef612ffcf282c0792"
         },
         {
             "abi": "x86_64",
             "label": "Emulator เท่านั้น",
             "file": "downloads/app-x86_64-release.apk",
-            "sizeBytes": 25705631,
-            "sha256": "0eb4f9d0389d351605bd51cf1d86edd9da1a1cf6be24c1642e4f43b24b690658"
+            "sizeBytes": 25705627,
+            "sha256": "9db97db63b8e8e4409646eaf3b8c6396ffb53057d1a4daa93d90201c9c19ec72"
         }
     ]
 }
