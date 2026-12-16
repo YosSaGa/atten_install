@@ -1,11 +1,12 @@
 {
     "appName": "Cirrus EMS",
     "version": "1.0.0",
-    "versionCode": 2004,
+    "versionCode": 2005,
     "releaseDate": "2026-12-04",
     "minAndroid": "7.0",
     "mandatory": false,
     "releaseNotes": [
+        "Switches production API endpoint to https://api.cirrusgroupworkspace.com/api/v1/ems.",
         "Updates /work-assignments query parameter from teamMemberId to userId to match the latest EMS backend.",
         "Auto-recovers stale attendance photo references (selfieStorageKey) instead of looping on Retry.",
         "Displays backend user nickname (userProfile.nickname) across Profile, Drawer, Switch Account, Work Orders, and Leave Approval.",
@@ -14,6 +15,21 @@
         "Adds check-in and check-out photos to work reports."
     ],
     "changelog": [
+        {
+            "date": "2026-12-16",
+            "build": "Build 2005",
+            "items": {
+                "th": [
+                    "เปลี่ยนโดเมน API หลักของแอปเป็น https://api.cirrusgroupworkspace.com/api/v1/ems"
+                ],
+                "en": [
+                    "Switched production API endpoint to https://api.cirrusgroupworkspace.com/api/v1/ems."
+                ],
+                "ms": [
+                    "Menukar titik akhir API pengeluaran kepada https://api.cirrusgroupworkspace.com/api/v1/ems."
+                ]
+            }
+        },
         {
             "date": "2026-12-15",
             "build": "Build 2004 / 2003",
@@ -112,22 +128,22 @@
             "abi": "arm64-v8a",
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
-            "sizeBytes": 24181913,
-            "sha256": "8cd7d82a57af4b734faa08da6b11f65b71be83a23d47d017222af92eb8bcd4e4"
+            "sizeBytes": 24181921,
+            "sha256": "92e73e0549f6ecd8cf739e594904970bcc8352c693db76452f6e21c1670cb27b"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
-            "sizeBytes": 22378253,
-            "sha256": "92312f612d6ff9d35a6738943517198aa0d0697ba627ae8ef612ffcf282c0792"
+            "sizeBytes": 22378261,
+            "sha256": "7d14c76eda3c6c4c004dcf707325523353a58debd6034c5a92e0249887f65952"
         },
         {
             "abi": "x86_64",
             "label": "Emulator เท่านั้น",
             "file": "downloads/app-x86_64-release.apk",
-            "sizeBytes": 25705627,
-            "sha256": "9db97db63b8e8e4409646eaf3b8c6396ffb53057d1a4daa93d90201c9c19ec72"
+            "sizeBytes": 25705635,
+            "sha256": "f021907b52a20386c26893aa2339491f8a0148445aa3ba7ca1400676df5d1214"
         }
     ]
 }
