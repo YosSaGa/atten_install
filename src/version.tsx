@@ -27,6 +27,7 @@ export type VersionInfo = {
   version: string;
   versionCode: number;
   releaseDate: string;
+  lastUpdated?: string;
   minAndroid: string;
   mandatory: boolean;
   releaseNotes: string[];

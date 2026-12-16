@@ -196,6 +196,10 @@ export function DownloadSection() {
                 <dd>{data ? formatDate(data.releaseDate, lang) : '—'}</dd>
               </div>
               <div>
+                <dt>{t('download.lastUpdated')}</dt>
+                <dd>{data ? formatDate(data.lastUpdated || data.releaseDate, lang) : '—'}</dd>
+              </div>
+              <div>
                 <dt>{t('download.android')}</dt>
                 <dd>{data?.minAndroid || '—'}</dd>
               </div>
