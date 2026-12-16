@@ -192,6 +192,10 @@ export function DownloadSection() {
                 <dd>{data ? `v${data.version}` : '—'}</dd>
               </div>
               <div>
+                <dt>{t('download.versionCode')}</dt>
+                <dd>{data ? data.versionCode : '—'}</dd>
+              </div>
+              <div>
                 <dt>{t('download.released')}</dt>
                 <dd>{data ? formatDate(data.releaseDate, lang) : '—'}</dd>
               </div>
@@ -199,13 +203,9 @@ export function DownloadSection() {
                 <dt>{t('download.lastUpdated')}</dt>
                 <dd>{data ? formatDate(data.lastUpdated || data.releaseDate, lang) : '—'}</dd>
               </div>
-              <div>
+              <div style={{ gridColumn: '1 / -1' }}>
                 <dt>{t('download.android')}</dt>
-                <dd>{data?.minAndroid || '—'}</dd>
-              </div>
-              <div>
-                <dt>{t('download.versionCode')}</dt>
-                <dd>{data ? data.versionCode : '—'}</dd>
+                <dd>{data?.minAndroid ? `${data.minAndroid}+` : '—'}</dd>
               </div>
             </motion.dl>
 
