@@ -218,7 +218,26 @@ export function DownloadSection() {
 
             <motion.div className="release-notes" {...notes}>
               <h3>{t('download.releaseNotes')}</h3>
-              {data && data.releaseNotes.length > 0 ? (
+              {data?.changelog && data.changelog.length > 0 ? (
+                <div className="changelog-list">
+                  {data.changelog.map((entry) => {
+                    const items = entry.items[lang] ?? entry.items.en ?? [];
+                    return (
+                      <div className="changelog-group" key={`${entry.date}-${entry.build ?? ''}`}>
+                        <div className="changelog-head">
+                          <span className="changelog-date">{formatDate(entry.date, lang)}</span>
+                          {entry.build && <span className="changelog-build">{entry.build}</span>}
+                        </div>
+                        <ul>
+                          {items.map((note) => (
+                            <li key={note}>{note}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    );
+                  })}
+                </div>
+              ) : data && data.releaseNotes.length > 0 ? (
                 <ul>
                   {data.releaseNotes.map((note) => (
                     <li key={note}>{note}</li>

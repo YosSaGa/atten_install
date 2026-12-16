@@ -200,6 +200,39 @@
   list-style: disc;
 }
 
+.changelog-list {
+  display: grid;
+  gap: 12px;
+}
+
+.changelog-group {
+  padding-left: 10px;
+  border-left: 2px solid var(--border);
+}
+
+.changelog-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.changelog-date {
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.changelog-build {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(16, 45, 64, 0.08);
+  color: var(--muted);
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
 .text-link {
   display: inline-flex;
   align-items: center;

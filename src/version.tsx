@@ -16,6 +16,12 @@ export type DownloadEntry = {
   sha256: string;
 };
 
+export type ChangelogEntry = {
+  date: string;
+  build?: string;
+  items: Record<Lang, string[]>;
+};
+
 export type VersionInfo = {
   appName: string;
   version: string;
@@ -24,6 +30,7 @@ export type VersionInfo = {
   minAndroid: string;
   mandatory: boolean;
   releaseNotes: string[];
+  changelog?: ChangelogEntry[];
   downloads: DownloadEntry[];
 };
 

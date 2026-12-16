@@ -13,6 +13,100 @@
         "Adds beta/trial disclaimer notice on Pay Estimate and Pay Simulator screens.",
         "Adds check-in and check-out photos to work reports."
     ],
+    "changelog": [
+        {
+            "date": "2026-12-15",
+            "build": "Build 2004 / 2003",
+            "items": {
+                "th": [
+                    "ปรับพารามิเตอร์ /work-assignments จาก teamMemberId เป็น userId ให้ตรงกับ Backend ล่าสุด",
+                    "แก้บั๊กหน้าลงเวลาค้างปุ่ม Retry เมื่อรูปเดิม (selfieStorageKey) หมดอายุบนเซิร์ฟเวอร์ โดยอัปโหลดซ้ำอัตโนมัติหรือรีเซ็ตให้ถ่ายใหม่ได้"
+                ],
+                "en": [
+                    "Updated /work-assignments query parameter from teamMemberId to userId to match the latest EMS backend.",
+                    "Fixed attendance getting stuck on Retry when selfieStorageKey expires on the server (auto re-uploads saved photo or resets to Check In)."
+                ],
+                "ms": [
+                    "Mengemas kini parameter /work-assignments daripada teamMemberId kepada userId agar sepadan dengan pelayan EMS terkini.",
+                    "Membaiki skrin kehadiran yang tersekat pada butang Retry apabila selfieStorageKey tamat tempoh di pelayan."
+                ]
+            }
+        },
+        {
+            "date": "2026-12-11",
+            "build": "Build 2002",
+            "items": {
+                "th": [
+                    "แสดงชื่อเล่น (nickname) จากระบบหลังบ้านในเมนู Drawer, สลับบัญชี, งานช่าง และอนุมัติใบลา พร้อมแถว Nickname ในหน้าโปรไฟล์"
+                ],
+                "en": [
+                    "Displayed backend user nickname (userProfile.nickname) across Profile, Drawer, Switch Account, Work Orders, and Leave Approval."
+                ],
+                "ms": [
+                    "Memaparkan nama panggilan (userProfile.nickname) pada Profil, Laci Menu, Tukar Akaun, Pesanan Kerja dan Kelulusan Cuti."
+                ]
+            }
+        },
+        {
+            "date": "2026-12-08",
+            "build": "Build 2001",
+            "items": {
+                "th": [
+                    "เพิ่มตัวเลือกลาครึ่งวันเช้าและครึ่งวันบ่าย (0.5 วัน) ในฟอร์มขอลา แบบร่าง หน้าอนุมัติ และไฟล์ PDF ใบลา"
+                ],
+                "en": [
+                    "Added half-day morning and afternoon (0.5 day) leave request options across requests, drafts, approvals, and Leave PDF."
+                ],
+                "ms": [
+                    "Menambah pilihan cuti separuh hari pagi dan petang (0.5 hari) pada permohonan, draf, kelulusan dan PDF cuti."
+                ]
+            }
+        },
+        {
+            "date": "2026-12-07",
+            "build": "Build 2000",
+            "items": {
+                "th": [
+                    "เพิ่มข้อความแจ้งเตือนช่วงทดลองใช้งานในหน้าประมาณการเงินเดือนและ Pay Simulator"
+                ],
+                "en": [
+                    "Added beta/trial disclaimer notice on Pay Estimate and Pay Simulator screens."
+                ],
+                "ms": [
+                    "Menambah notis percubaan pada skrin Anggaran Gaji dan Simulator Gaji."
+                ]
+            }
+        },
+        {
+            "date": "2026-12-05",
+            "items": {
+                "th": [
+                    "เพิ่มการแสดงรูปถ่ายเข้า-ออกงานในรายงานช่าง พร้อมระบบป้องกันการกดส่งรายงานและใบลาซ้ำ"
+                ],
+                "en": [
+                    "Added check-in and check-out photos to technician work reports, plus duplicate-submission protection."
+                ],
+                "ms": [
+                    "Menambah foto daftar masuk dan keluar pada laporan kerja serta perlindungan penghantaran berganda."
+                ]
+            }
+        },
+        {
+            "date": "2026-12-04",
+            "build": "v1.0.0",
+            "items": {
+                "th": [
+                    "เปิดตัวเวอร์ชันแรก: ลงเวลาพร้อมรูปถ่ายและ GPS, ประวัติรายเดือน, โหมดช่าง, ประมาณการค่าแรง, ใบลา PDF, 3 ธีม และ 3 ภาษา"
+                ],
+                "en": [
+                    "Initial release: photo & GPS attendance, monthly history, technician mode, pay estimate, leave requests with PDF, 3 themes, and 3 languages."
+                ],
+                "ms": [
+                    "Keluaran awal: kehadiran foto & GPS, sejarah bulanan, mod juruteknik, anggaran gaji, permohonan cuti PDF, 3 tema dan 3 bahasa."
+                ]
+            }
+        }
+    ],
     "downloads": [
         {
             "abi": "arm64-v8a",
