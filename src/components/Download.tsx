@@ -43,13 +43,6 @@ const fallbackEntries: Record<string, DownloadEntry> = {
     sizeBytes: 0,
     sha256: '',
   },
-  x86_64: {
-    abi: 'x86_64',
-    label: '',
-    file: 'downloads/app-x86_64-release.apk',
-    sizeBytes: 0,
-    sha256: '',
-  },
 };
 
 function Checksum({ entry }: { entry: DownloadEntry }) {
@@ -125,6 +118,7 @@ export function DownloadSection() {
   const { isIOS, isEmulator } = usePlatform();
   const reduce = useReducedMotion();
   const [otherOpen, setOtherOpen] = useState(false);
+  const [changelogExpanded, setChangelogExpanded] = useState(false);
   const shell = useReveal({ y: 30, scale: 0.985, amount: 0.15 });
   const specs = useReveal({ y: 16, delay: 0.12, amount: 0.2 });
   const notes = useReveal({ y: 16, delay: 0.18, amount: 0.2 });
@@ -150,11 +144,6 @@ export function DownloadSection() {
       entry: getEntry('armeabi-v7a') ?? fallbackEntries['armeabi-v7a'],
       label: t('download.abi.armv7'),
       key: 'armeabi-v7a',
-    },
-    {
-      entry: getEntry('x86_64') ?? fallbackEntries['x86_64'],
-      label: t('download.abi.x86'),
-      key: 'x86_64',
     },
   ];
 
@@ -219,24 +208,46 @@ export function DownloadSection() {
             <motion.div className="release-notes" {...notes}>
               <h3>{t('download.releaseNotes')}</h3>
               {data?.changelog && data.changelog.length > 0 ? (
-                <div className="changelog-list">
-                  {data.changelog.map((entry) => {
-                    const items = entry.items[lang] ?? entry.items.en ?? [];
-                    return (
-                      <div className="changelog-group" key={`${entry.date}-${entry.build ?? ''}`}>
-                        <div className="changelog-head">
-                          <span className="changelog-date">{formatDate(entry.date, lang)}</span>
-                          {entry.build && <span className="changelog-build">{entry.build}</span>}
+                <>
+                  <div className="changelog-list">
+                    {(changelogExpanded ? data.changelog : data.changelog.slice(0, 2)).map((entry) => {
+                      const items = entry.items[lang] ?? entry.items.en ?? [];
+                      return (
+                        <div className="changelog-group" key={`${entry.date}-${entry.build ?? ''}`}>
+                          <div className="changelog-head">
+                            <span className="changelog-date">{formatDate(entry.date, lang)}</span>
+                            {entry.build && <span className="changelog-build">{entry.build}</span>}
+                          </div>
+                          <ul>
+                            {items.map((note) => (
+                              <li key={note}>{note}</li>
+                            ))}
+                          </ul>
                         </div>
-                        <ul>
-                          {items.map((note) => (
-                            <li key={note}>{note}</li>
-                          ))}
-                        </ul>
-                      </div>
-                    );
-                  })}
-                </div>
+                      );
+                    })}
+                  </div>
+                  {data.changelog.length > 2 && (
+                    <button
+                      type="button"
+                      className="text-link"
+                      style={{ background: 'none', border: 0, padding: '8px 0 0', cursor: 'pointer' }}
+                      onClick={() => setChangelogExpanded((v) => !v)}
+                    >
+                      {changelogExpanded
+                        ? lang === 'th'
+                          ? 'ย่อลง'
+                          : lang === 'ms'
+                            ? 'Tunjuk sedikit'
+                            : 'Show less'
+                        : lang === 'th'
+                          ? `ดูทั้งหมด (${data.changelog.length})`
+                          : lang === 'ms'
+                            ? `Lihat semua (${data.changelog.length})`
+                            : `Show all updates (${data.changelog.length})`}
+                    </button>
+                  )}
+                </>
               ) : data && data.releaseNotes.length > 0 ? (
                 <ul>
                   {data.releaseNotes.map((note) => (
