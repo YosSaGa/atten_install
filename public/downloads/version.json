@@ -6,12 +6,12 @@
     "minAndroid": "7.0",
     "mandatory": false,
     "releaseNotes": [
-        "Adds In-App Auto-Update checking atten-install version.json on launch and in Settings.",
-        "Switches production API endpoint to https://api.cirrusgroupworkspace.com/api/v1/ems.",
-        "Updates /work-assignments query parameter from teamMemberId to userId to match the latest EMS backend.",
-        "Auto-recovers stale attendance photo references (selfieStorageKey) instead of looping on Retry.",
-        "Displays backend user nickname (userProfile.nickname) across Profile, Drawer, Switch Account, Work Orders, and Leave Approval.",
-        "Adds half-day morning and afternoon (0.5 day) leave request options."
+        "Added in-app auto-update.",
+        "Updated server connection for improved stability.",
+        "Updated work assignment sync with the latest system.",
+        "Fixed attendance check-in getting stuck on Retry.",
+        "Added nickname display across Profile and menus.",
+        "Added half-day (morning/afternoon) leave requests."
     ],
     "changelog": [
         {
@@ -19,16 +19,16 @@
             "build": "Build 2006 / 2005",
             "items": {
                 "th": [
-                    "เพิ่มระบบอัปเดตอัตโนมัติในแอป (In-App Auto-Update) ตรวจเช็กเวอร์ชันใหม่ตอนเปิดแอปและในหน้าตั้งค่า พร้อมโหลดไฟล์ตรงรุ่นและติดตั้งทันที",
-                    "เปลี่ยนโดเมน API หลักของแอปเป็น https://api.cirrusgroupworkspace.com/api/v1/ems"
+                    "เพิ่มระบบอัปเดตอัตโนมัติในแอป",
+                    "ปรับปรุงการเชื่อมต่อเซิร์ฟเวอร์ให้เสถียรขึ้น"
                 ],
                 "en": [
-                    "Added In-App Auto-Update that checks for new builds on launch and in Settings, downloads the matching ABI APK, and launches the installer.",
-                    "Switched production API endpoint to https://api.cirrusgroupworkspace.com/api/v1/ems."
+                    "Added in-app auto-update.",
+                    "Updated server connection for improved stability."
                 ],
                 "ms": [
-                    "Menambah Kemas Kini Automatik Dalam Aplikasi (In-App Auto-Update) semasa pelancaran dan dalam Tetapan.",
-                    "Menukar titik akhir API pengeluaran kepada https://api.cirrusgroupworkspace.com/api/v1/ems."
+                    "Menambah kemas kini automatik dalam aplikasi.",
+                    "Mengemas kini sambungan pelayan untuk kestabilan lebih baik."
                 ]
             }
         },
@@ -37,16 +37,16 @@
             "build": "Build 2004 / 2003",
             "items": {
                 "th": [
-                    "ปรับพารามิเตอร์ /work-assignments จาก teamMemberId เป็น userId ให้ตรงกับ Backend ล่าสุด",
-                    "แก้บั๊กหน้าลงเวลาค้างปุ่ม Retry เมื่อรูปเดิม (selfieStorageKey) หมดอายุบนเซิร์ฟเวอร์ โดยอัปโหลดซ้ำอัตโนมัติหรือรีเซ็ตให้ถ่ายใหม่ได้"
+                    "ปรับปรุงการซิงก์รายการงานให้รองรับระบบล่าสุด",
+                    "แก้ปัญหาหน้าลงเวลาค้างที่ปุ่มลองใหม่ (Retry)"
                 ],
                 "en": [
-                    "Updated /work-assignments query parameter from teamMemberId to userId to match the latest EMS backend.",
-                    "Fixed attendance getting stuck on Retry when selfieStorageKey expires on the server (auto re-uploads saved photo or resets to Check In)."
+                    "Updated work assignment sync with the latest system.",
+                    "Fixed attendance check-in getting stuck on Retry."
                 ],
                 "ms": [
-                    "Mengemas kini parameter /work-assignments daripada teamMemberId kepada userId agar sepadan dengan pelayan EMS terkini.",
-                    "Membaiki skrin kehadiran yang tersekat pada butang Retry apabila selfieStorageKey tamat tempoh di pelayan."
+                    "Mengemas kini penyelarasan tugasan dengan sistem terkini.",
+                    "Membaiki skrin kehadiran yang tersekat pada butang Cuba Semula."
                 ]
             }
         },
@@ -55,13 +55,13 @@
             "build": "Build 2002",
             "items": {
                 "th": [
-                    "แสดงชื่อเล่น (nickname) จากระบบหลังบ้านในเมนู Drawer, สลับบัญชี, งานช่าง และอนุมัติใบลา พร้อมแถว Nickname ในหน้าโปรไฟล์"
+                    "เพิ่มการแสดงชื่อเล่นในหน้าโปรไฟล์และเมนูต่างๆ"
                 ],
                 "en": [
-                    "Displayed backend user nickname (userProfile.nickname) across Profile, Drawer, Switch Account, Work Orders, and Leave Approval."
+                    "Added nickname display across Profile and menus."
                 ],
                 "ms": [
-                    "Memaparkan nama panggilan (userProfile.nickname) pada Profil, Laci Menu, Tukar Akaun, Pesanan Kerja dan Kelulusan Cuti."
+                    "Menambah paparan nama panggilan pada Profil dan menu."
                 ]
             }
         },
@@ -70,13 +70,13 @@
             "build": "Build 2001",
             "items": {
                 "th": [
-                    "เพิ่มตัวเลือกลาครึ่งวันเช้าและครึ่งวันบ่าย (0.5 วัน) ในฟอร์มขอลา แบบร่าง หน้าอนุมัติ และไฟล์ PDF ใบลา"
+                    "เพิ่มตัวเลือกลาครึ่งวันเช้าและครึ่งวันบ่าย"
                 ],
                 "en": [
-                    "Added half-day morning and afternoon (0.5 day) leave request options across requests, drafts, approvals, and Leave PDF."
+                    "Added half-day (morning/afternoon) leave requests."
                 ],
                 "ms": [
-                    "Menambah pilihan cuti separuh hari pagi dan petang (0.5 hari) pada permohonan, draf, kelulusan dan PDF cuti."
+                    "Menambah pilihan cuti separuh hari (pagi/petang)."
                 ]
             }
         },
@@ -85,13 +85,13 @@
             "build": "Build 2000",
             "items": {
                 "th": [
-                    "เพิ่มข้อความแจ้งเตือนช่วงทดลองใช้งานในหน้าประมาณการเงินเดือนและ Pay Simulator"
+                    "เพิ่มข้อความแจ้งเตือนช่วงทดลองใช้งานในหน้าประมาณการเงินเดือน"
                 ],
                 "en": [
-                    "Added beta/trial disclaimer notice on Pay Estimate and Pay Simulator screens."
+                    "Added trial notice on Pay Estimate and Pay Simulator."
                 ],
                 "ms": [
-                    "Menambah notis percubaan pada skrin Anggaran Gaji dan Simulator Gaji."
+                    "Menambah notis percubaan pada Anggaran Gaji dan Simulator Gaji."
                 ]
             }
         },
@@ -99,13 +99,13 @@
             "date": "2026-12-05",
             "items": {
                 "th": [
-                    "เพิ่มการแสดงรูปถ่ายเข้า-ออกงานในรายงานช่าง พร้อมระบบป้องกันการกดส่งรายงานและใบลาซ้ำ"
+                    "เพิ่มรูปถ่ายเข้า-ออกงานในรายงานช่างและป้องกันการส่งซ้ำ"
                 ],
                 "en": [
-                    "Added check-in and check-out photos to technician work reports, plus duplicate-submission protection."
+                    "Added attendance photos to work reports and duplicate-submit protection."
                 ],
                 "ms": [
-                    "Menambah foto daftar masuk dan keluar pada laporan kerja serta perlindungan penghantaran berganda."
+                    "Menambah foto kehadiran dalam laporan kerja serta perlindungan penghantaran berganda."
                 ]
             }
         },
@@ -114,13 +114,13 @@
             "build": "v1.0.0",
             "items": {
                 "th": [
-                    "เปิดตัวเวอร์ชันแรก: ลงเวลาพร้อมรูปถ่ายและ GPS, ประวัติรายเดือน, โหมดช่าง, ประมาณการค่าแรง, ใบลา PDF, 3 ธีม และ 3 ภาษา"
+                    "เปิดตัวเวอร์ชันแรก: ลงเวลา, ประวัติ, โหมดช่าง, ประมาณการค่าแรง, ใบลา PDF, 3 ธีม และ 3 ภาษา"
                 ],
                 "en": [
-                    "Initial release: photo & GPS attendance, monthly history, technician mode, pay estimate, leave requests with PDF, 3 themes, and 3 languages."
+                    "Initial release: attendance, history, technician mode, pay estimate, leave PDF, themes, and 3 languages."
                 ],
                 "ms": [
-                    "Keluaran awal: kehadiran foto & GPS, sejarah bulanan, mod juruteknik, anggaran gaji, permohonan cuti PDF, 3 tema dan 3 bahasa."
+                    "Pelancaran pertama: kehadiran, sejarah, mod juruteknik, anggaran gaji, PDF cuti, tema dan 3 bahasa."
                 ]
             }
         }
