@@ -1,17 +1,34 @@
 {
     "appName": "Cirrus EMS",
     "version": "1.0.0",
-    "versionCode": 2009,
+    "versionCode": 2010,
     "releaseDate": "2026-12-04",
     "lastUpdated": "2026-12-22",
     "minAndroid": "7.0",
     "mandatory": false,
     "releaseNotes": [
-        "Added What's New changelog screen in Settings with automatic build number display.",
-        "Checks for updates automatically when returning to the app from background.",
-        "Handles deleted work reports cleanly by clearing badges and refreshing the list."
+        "Fixed an issue where technicians could not start a new job after a previous job was cancelled.",
+        "Shows exact server conflict details if a job start request is rejected."
     ],
     "changelog": [
+        {
+            "date": "2026-12-22",
+            "build": "Build 2010",
+            "items": {
+                "th": [
+                    "แก้ปัญหากดเริ่มงานไม่ได้ (409 Conflict) หลังงานก่อนหน้าถูกยกเลิกหรือลบจากระบบ",
+                    "แสดงรายละเอียดสาเหตุจริงจากเซิร์ฟเวอร์เมื่อสถานะงานขัดแย้ง"
+                ],
+                "en": [
+                    "Fixed an issue blocking technicians from starting a job after a previous job was cancelled or deleted.",
+                    "Shows exact server conflict details when a job start request is rejected."
+                ],
+                "ms": [
+                    "Membaiki isu tidak dapat memulakan kerja baharu selepas kerja terdahulu dibatalkan atau dipadam.",
+                    "Memaparkan butiran konflik pelayan yang sebenar jika permintaan mula kerja ditolak."
+                ]
+            }
+        },
         {
             "date": "2026-12-22",
             "build": "Build 2009",
@@ -189,14 +206,14 @@
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
             "sizeBytes": 24379633,
-            "sha256": "b836012bb9a0fd0921d450b9c1239c1f12742a18724d3b771c7d54557dd962e2"
+            "sha256": "f10de42bd85ef5b2cd3105a00036415cf8520d67bbc23fef79d4ffa3873a6d4a"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
             "sizeBytes": 22526817,
-            "sha256": "e2a7009884b09350f56244de35943fa144def773e8ea41174bb18589b1ca907c"
+            "sha256": "cb0e4dffb511fa61d27e42d2ee0ece566409423055529ededbc1d6144654bc99"
         }
     ]
 }
