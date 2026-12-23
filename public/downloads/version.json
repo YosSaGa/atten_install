@@ -1,16 +1,48 @@
 {
     "appName": "Cirrus EMS",
-    "version": "1.0.0",
-    "versionCode": 2010,
+    "version": "1.0.1",
+    "versionCode": 2011,
     "releaseDate": "2026-12-04",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-23",
     "minAndroid": "7.0",
     "mandatory": false,
     "releaseNotes": [
-        "Fixed an issue where technicians could not start a new job after a previous job was cancelled.",
-        "Shows exact server conflict details if a job start request is rejected."
+        "New circular Cirrus EMS app icon and logo across mobile and web.",
+        "Technicians can now navigate back from Work Report (draft auto-saved) while keeping next job and logout locked.",
+        "Added mid-day Lunch Out / Afternoon In scan prompt during active jobs without closing the job session.",
+        "Fixed front-camera selfie mirror flip, first-time camera open crash, and added full job details view on Attendance."
     ],
     "changelog": [
+        {
+            "date": "2026-12-23",
+            "build": "v1.0.1 (Build 2011)",
+            "items": {
+                "th": [
+                    "อัปเดตเวอร์ชันเป็น 1.0.1 พร้อมโลโก้กลมใหม่ Cirrus EMS",
+                    "เพิ่มปุ่มย้อนกลับในหน้ารายงานช่าง (บันทึกแบบร่างอัตโนมัติ) พร้อมการ์ดแจ้งเตือนรายงานค้างส่งใหญ่ชัดเจน",
+                    "เพิ่มปุ่มสแกนพักเที่ยง/เข้าบ่ายแบบออฟฟิศระหว่างรับงาน โดยไม่ปิดใบงาน",
+                    "แก้กล้องหน้ากลับด้านอัตโนมัติ แก้แครชเปิดกล้องครั้งแรก และเพิ่มกดดูรายละเอียดงานเต็มจากหน้า Attendance",
+                    "ปรับหน้า Office Daily Report เป็น Coming Soon และเชื่อมต่อ API หลัก",
+                    "เพิ่มรองรับเว็บ & iOS Safari PWA พร้อมปรับหน้าจอ PC/Desktop ให้สมบูรณ์ขึ้น"
+                ],
+                "en": [
+                    "Updated to v1.0.1 with the new circular Cirrus EMS logo and adaptive icon.",
+                    "Added back navigation in Work Report with auto-saved draft and a prominent pending-report alert card.",
+                    "Added office-style Lunch Out / Afternoon In scan prompt during active jobs without closing the session.",
+                    "Fixed front-camera selfie horizontal flip, first-time camera open crash, and added tap-to-view full job details.",
+                    "Set Office Daily Report to Coming Soon and connected to the production API.",
+                    "Added responsive Web & iOS Safari PWA support with upgraded desktop sidebar layout."
+                ],
+                "ms": [
+                    "Dikemas kini kepada v1.0.1 dengan logo bulat baharu Cirrus EMS.",
+                    "Menambah butang kembali dalam Laporan Kerja (simpan draf automatik) dan kad amaran laporan tertunda.",
+                    "Menambah imbasan Rehat Tengah Hari / Masuk Petang semasa kerja aktif tanpa menutup sesi kerja.",
+                    "Membaiki pantulan selfie kamera depan, ralat buka kamera pertama kali, dan paparan penuh butiran kerja.",
+                    "Menetapkan Laporan Harian Pejabat sebagai Coming Soon dan menyambung ke API utama.",
+                    "Menambah sokongan Web responsif & iOS Safari PWA dengan susun atur desktop yang diperbaharui."
+                ]
+            }
+        },
         {
             "date": "2026-12-22",
             "build": "Build 2010",
@@ -205,15 +237,15 @@
             "abi": "arm64-v8a",
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
-            "sizeBytes": 24379633,
-            "sha256": "f10de42bd85ef5b2cd3105a00036415cf8520d67bbc23fef79d4ffa3873a6d4a"
+            "sizeBytes": 24635340,
+            "sha256": "f6c8023f1c5534d6ae4002b2f730258037553c3716e9cc9d341618fb09312bb5"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
-            "sizeBytes": 22526817,
-            "sha256": "cb0e4dffb511fa61d27e42d2ee0ece566409423055529ededbc1d6144654bc99"
+            "sizeBytes": 22749756,
+            "sha256": "6d960694b36798027fecd0abd478c34a4599079894110bfdfb01f5bff0da3c94"
         }
     ]
 }
