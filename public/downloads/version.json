@@ -1,18 +1,33 @@
 {
     "appName": "Cirrus EMS",
     "version": "1.0.1",
-    "versionCode": 2013,
+    "versionCode": 2014,
     "releaseDate": "2026-12-04",
     "lastUpdated": "2026-12-24",
     "minAndroid": "7.0",
     "mandatory": false,
     "releaseNotes": [
+        "Hotfix: Updated technician work report photo limits to minimum 4, maximum 20 (excluding check-in/check-out photos) and expanded revision photo cap to 20.",
         "Hotfix: Added a prominent Returned Report (Needs Revision) alert card directly on the Technician tab with reviewer feedback and a direct Edit Returned Report button.",
         "Hotfix: Prevented duplicate check-in on jobs with returned reports, submitted scheduled reports, or under_qc status.",
-        "Hotfix: Grouped Scheduled Today jobs first and added last-known GPS fallback during Check Out.",
-        "Hotfix: Added dedicated Technician tab (default for technician accounts), red due-indicator dots, and larger In Progress / Completed checkout cards."
+        "Hotfix: Grouped Scheduled Today jobs first, added last-known GPS fallback during Check Out, and enlarged In Progress / Completed checkout cards."
     ],
     "changelog": [
+        {
+            "date": "2026-12-24",
+            "build": "v1.0.1 Hotfix (Build 2014)",
+            "items": {
+                "th": [
+                    "Hotfix: ปรับจำนวนรูปภาพรายงานช่างเป็นขั้นต่ำ 4 รูป และสูงสุด 20 รูป (ไม่นับรวมรูป Check-in / Check-out) พร้อมขยายจำนวนรูปสูงสุดในหน้าแก้ไขรายงานตีกลับเป็น 20 รูป"
+                ],
+                "en": [
+                    "Hotfix: Updated technician work report photo limits to minimum 4, maximum 20 (excluding check-in/check-out photos) and expanded returned-report revision photo cap to 20."
+                ],
+                "ms": [
+                    "Hotfix: Mengemas kini had foto laporan kerja juruteknik kepada minimum 4, maksimum 20 (tidak termasuk foto daftar masuk/keluar) dan meluaskan had foto semakan laporan kepada 20."
+                ]
+            }
+        },
         {
             "date": "2026-12-24",
             "build": "v1.0.1 Hotfix (Build 2013)",
@@ -277,14 +292,14 @@
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
             "sizeBytes": 24635744,
-            "sha256": "48f3bc3e0d5af5bfdf1a13be7ca136af6ba2bdd1ce2147faeaca28e89f218adb"
+            "sha256": "d01d85d3c9019943ca15bb54d109b46b9d103e8ccbc3ea550f0fdedb5d2dd00b"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
             "sizeBytes": 22799312,
-            "sha256": "1c7a249c02c8796436579fd122635a76482a6f5295d2a17d05d9ee3ba7f61309"
+            "sha256": "9919dde7fa39a2d6fd8dcfe046f4936a1d27b3390faf31214b3ef649a94f18dd"
         }
     ]
 }
