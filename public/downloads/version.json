@@ -1,18 +1,42 @@
 {
     "appName": "Cirrus EMS",
     "version": "1.0.1",
-    "versionCode": 2011,
+    "versionCode": 2012,
     "releaseDate": "2026-12-04",
-    "lastUpdated": "2026-12-23",
+    "lastUpdated": "2026-12-24",
     "minAndroid": "7.0",
     "mandatory": false,
     "releaseNotes": [
-        "New circular Cirrus EMS app icon and logo across mobile and web.",
-        "Technicians can now navigate back from Work Report (draft auto-saved) while keeping next job and logout locked.",
-        "Added mid-day Lunch Out / Afternoon In scan prompt during active jobs without closing the job session.",
-        "Fixed front-camera selfie mirror flip, first-time camera open crash, and added full job details view on Attendance."
+        "Hotfix: Prevented duplicate check-in on jobs with returned reports, submitted scheduled reports, or under_qc status, with direct Edit returned report actions.",
+        "Hotfix: Grouped Scheduled Today jobs first and added last-known GPS fallback during Check Out.",
+        "Hotfix: Added dedicated Technician tab (default for technician accounts) and red due-indicator dots on Attendance and Technician tabs.",
+        "Hotfix: Enlarged In Progress / Completed selection cards on Check Out and End Shift sheets."
     ],
     "changelog": [
+        {
+            "date": "2026-12-24",
+            "build": "v1.0.1 Hotfix (Build 2012)",
+            "items": {
+                "th": [
+                    "Hotfix: ป้องกันช่างกด Check-in ซ้ำบนงานที่รายงานถูกตีกลับ งานที่ส่งรายงานแล้ว หรือสถานะ under_qc พร้อมข้อความ \"ไม่ต้องกด Check-in ใหม่\" และปุ่ม \"แก้ไขรายงานที่ถูกตีกลับ\"",
+                    "Hotfix: แยกหมวดงานที่มีกะวันนี้ (SCHEDULED TODAY) ไว้บนสุด และเพิ่ม fallback ใช้ตำแหน่ง GPS ล่าสุดเมื่อจับพิกัดสดตอน Check-out ไม่ทัน",
+                    "Hotfix: แยกแท็บ Technician สำหรับช่างโดยเฉพาะ (เปิดแอปเข้าแท็บนี้เป็นหน้าเริ่มต้น) พร้อมจุดแดงแจ้งเตือนบนแท็บ Attendance เฉพาะช่วงที่เปิดเช็กและยังไม่สแกน และบนแท็บ Technician เมื่อมีงานหรือรายงานค้าง",
+                    "Hotfix: ขยายการ์ดเลือก In Progress / Completed ในหน้า Check Out และ End Shift ให้ใหญ่และเห็นชัดขึ้น"
+                ],
+                "en": [
+                    "Hotfix: Prevented duplicate check-in on jobs with returned reports, submitted scheduled reports, or under_qc status, with \"Do not check in again\" guidance and a direct Edit returned report button.",
+                    "Hotfix: Grouped Scheduled Today jobs first (Bangkok date) and added last-known GPS fallback when high-accuracy location times out during Check Out.",
+                    "Hotfix: Split Technician workbench into its own default tab for technicians, with red due-indicator dots on Attendance (only while a scan window is open) and Technician (when work or reports need action).",
+                    "Hotfix: Upgraded In Progress / Completed selection in Check Out and End Shift sheets to larger, clearer cards."
+                ],
+                "ms": [
+                    "Hotfix: Menghalang daftar masuk berganda bagi kerja yang laporannya dipulangkan, telah dihantar, atau berstatus under_qc dengan panduan \"Tidak perlu daftar masuk semula\" dan butang edit laporan.",
+                    "Hotfix: Mengasingkan kerja Scheduled Today di bahagian atas dan menambah sandaran GPS terakhir semasa daftar keluar.",
+                    "Hotfix: Memisahkan tab Technician sebagai tab lalai juruteknik bersama titik merah pada Attendance (hanya semasa tingkap imbasan dibuka) dan Technician (apabila ada kerja atau laporan menunggu).",
+                    "Hotfix: Membesarkan kad pilihan In Progress / Completed dalam helaian Check Out dan End Shift."
+                ]
+            }
+        },
         {
             "date": "2026-12-23",
             "build": "v1.0.1 (Build 2011)",
@@ -237,15 +261,15 @@
             "abi": "arm64-v8a",
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
-            "sizeBytes": 24635340,
-            "sha256": "f6c8023f1c5534d6ae4002b2f730258037553c3716e9cc9d341618fb09312bb5"
+            "sizeBytes": 24635744,
+            "sha256": "19eaaf2a92ae2cf14ad46ba4b779e22efff56def8daa9270520276b9c7c3ab5b"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
-            "sizeBytes": 22749756,
-            "sha256": "6d960694b36798027fecd0abd478c34a4599079894110bfdfb01f5bff0da3c94"
+            "sizeBytes": 22799312,
+            "sha256": "73d97a4798710029e23b136c012e095c27fc551165412d345a6bd72560adc9ee"
         }
     ]
 }
