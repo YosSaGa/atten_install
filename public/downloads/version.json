@@ -1,18 +1,33 @@
 {
     "appName": "Cirrus EMS",
     "version": "1.0.1",
-    "versionCode": 2012,
+    "versionCode": 2013,
     "releaseDate": "2026-12-04",
     "lastUpdated": "2026-12-24",
     "minAndroid": "7.0",
     "mandatory": false,
     "releaseNotes": [
-        "Hotfix: Prevented duplicate check-in on jobs with returned reports, submitted scheduled reports, or under_qc status, with direct Edit returned report actions.",
+        "Hotfix: Added a prominent Returned Report (Needs Revision) alert card directly on the Technician tab with reviewer feedback and a direct Edit Returned Report button.",
+        "Hotfix: Prevented duplicate check-in on jobs with returned reports, submitted scheduled reports, or under_qc status.",
         "Hotfix: Grouped Scheduled Today jobs first and added last-known GPS fallback during Check Out.",
-        "Hotfix: Added dedicated Technician tab (default for technician accounts) and red due-indicator dots on Attendance and Technician tabs.",
-        "Hotfix: Enlarged In Progress / Completed selection cards on Check Out and End Shift sheets."
+        "Hotfix: Added dedicated Technician tab (default for technician accounts), red due-indicator dots, and larger In Progress / Completed checkout cards."
     ],
     "changelog": [
+        {
+            "date": "2026-12-24",
+            "build": "v1.0.1 Hotfix (Build 2013)",
+            "items": {
+                "th": [
+                    "Hotfix: เพิ่มการ์ดแจ้งเตือน \"รายงานถูกตีกลับ\" แบบใหญ่และเด่นบนหน้าแท็บ Technician โดยตรง แสดงรหัสงาน เหตุผลที่ผู้ตรวจตีกลับ ข้อความ \"ไม่ต้องกด Check-in ใหม่\" และปุ่ม \"แก้ไขรายงานที่ถูกตีกลับ\" กดแก้รายงานเดิมได้ทันที"
+                ],
+                "en": [
+                    "Hotfix: Added a prominent Returned Report (Needs Revision) alert card at the top of the Technician tab showing the job code, reviewer feedback, \"No need to check in again\" reminder, and a direct Edit Returned Report button."
+                ],
+                "ms": [
+                    "Hotfix: Menambah kad amaran Laporan Dipulangkan yang jelas di bahagian atas tab Technician bersama kod kerja, maklum balas penyemak, peringatan \"Tidak perlu daftar masuk semula\", dan butang Edit Laporan Dipulangkan."
+                ]
+            }
+        },
         {
             "date": "2026-12-24",
             "build": "v1.0.1 Hotfix (Build 2012)",
@@ -262,14 +277,14 @@
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
             "sizeBytes": 24635744,
-            "sha256": "19eaaf2a92ae2cf14ad46ba4b779e22efff56def8daa9270520276b9c7c3ab5b"
+            "sha256": "48f3bc3e0d5af5bfdf1a13be7ca136af6ba2bdd1ce2147faeaca28e89f218adb"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
             "sizeBytes": 22799312,
-            "sha256": "73d97a4798710029e23b136c012e095c27fc551165412d345a6bd72560adc9ee"
+            "sha256": "1c7a249c02c8796436579fd122635a76482a6f5295d2a17d05d9ee3ba7f61309"
         }
     ]
 }
