@@ -1,18 +1,39 @@
 {
     "appName": "Cirrus EMS",
     "version": "1.0.1",
-    "versionCode": 2015,
+    "versionCode": 2016,
     "releaseDate": "2026-12-04",
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-25",
     "minAndroid": "7.0",
     "mandatory": false,
     "releaseNotes": [
-        "Hotfix: Decoupled technician job check-in/check-out from /app-attendance/events so field work no longer sends off-window NOT COUNTED scans to HR Attendance Overview.",
-        "Hotfix: Removed duplicate SCAN / CHECK OUT shortcut from the Technician tab so Attendance owns the 4 daily scan windows exclusively.",
-        "Hotfix: Updated technician work report photo limits to minimum 4, maximum 20.",
-        "Hotfix: Added a prominent Returned Report (Needs Revision) alert card directly on the Technician tab."
+        "Hotfix: Removed Take a Break from active technician shifts so active jobs show a single circular CHECK OUT button.",
+        "Hotfix: Added one-tap Check In & Start on the Technician tab when not yet clocked in today (posts attendance scan only once on first shift start).",
+        "Hotfix: Added DAILY ATTENDANCE PHOTOS (x/4) card in Technician Work Report displaying and attaching Morning In, Lunch Out, Afternoon In, and Leave photos.",
+        "Hotfix: Decoupled subsequent job starts and job Check Out from /app-attendance/events to prevent off-window NOT COUNTED scans."
     ],
     "changelog": [
+        {
+            "date": "2026-12-25",
+            "build": "v1.0.1 Hotfix (Build 2016)",
+            "items": {
+                "th": [
+                    "Hotfix: นำปุ่ม Take a Break ออกจากหน้างานช่างที่กำลังทำงาน ให้แสดงปุ่ม CHECK OUT วงกลมเดียวชัดเจน",
+                    "Hotfix: เปิดให้กด Check In & Start ได้ในครั้งเดียวจากแท็บ Technician เมื่อยังไม่สแกนเข้างานวันนี้ (ส่งสแกนเข้างานเฉพาะครั้งแรก ไม่ส่งรายการ NOT COUNTED ซ้ำตอนเริ่มงานถัดไปหรือ Check Out)",
+                    "Hotfix: เพิ่มการ์ดรูปสแกนเข้า-ออกงานทั้ง 4 เวลา (Morning In, Lunch Out, Afternoon In, Leave) ในหน้ารายงานช่าง พร้อมแนบส่งอัตโนมัติ"
+                ],
+                "en": [
+                    "Hotfix: Removed the Take a Break button from active technician shifts, leaving a single circular CHECK OUT button.",
+                    "Hotfix: Added one-tap Check In & Start on the Technician tab when not yet clocked in today (records attendance only on the first shift start; subsequent job starts and Check Out never post off-window NOT COUNTED scans).",
+                    "Hotfix: Added the 4-slot DAILY ATTENDANCE PHOTOS card (Morning In, Lunch Out, Afternoon In, Leave) to the Technician Work Report and attached them on submit."
+                ],
+                "ms": [
+                    "Hotfix: Membuang butang Take a Break daripada syif juruteknik aktif supaya hanya satu butang bulat CHECK OUT dipaparkan.",
+                    "Hotfix: Menambah Check In & Start sekali ketik pada tab Technician jika belum daftar masuk hari ini (merekod kehadiran hanya pada mula syif pertama).",
+                    "Hotfix: Menambah kad FOTO KEHADIRAN HARIAN 4 slot (Morning In, Lunch Out, Afternoon In, Leave) pada Laporan Kerja Juruteknik dan melampirkannya semasa penghantaran."
+                ]
+            }
+        },
         {
             "date": "2026-12-24",
             "build": "v1.0.1 Hotfix (Build 2015)",
@@ -309,15 +330,15 @@
             "abi": "arm64-v8a",
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
-            "sizeBytes": 24635744,
-            "sha256": "cb8ba902c8b4c14a0ed82c85524e6afd155b8f8e81149b7610c722667f6a670a"
+            "sizeBytes": 24635796,
+            "sha256": "65876f9861085a244833d7f219a0d308e9dc5994fbb258069f090a4c44f8c8bc"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
-            "sizeBytes": 22799312,
-            "sha256": "85badcf64883388c806c15f6c61b0a6ed1ac786c2d8da0e890e56144b1397896"
+            "sizeBytes": 22799364,
+            "sha256": "c6aa209d481661f54850beb7dedd84c021f7b4ae18499d49ac056376f8be398c"
         }
     ]
 }
