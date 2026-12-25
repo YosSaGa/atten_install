@@ -1,18 +1,42 @@
 {
     "appName": "Cirrus EMS",
     "version": "1.0.1",
-    "versionCode": 2016,
+    "versionCode": 2017,
     "releaseDate": "2026-12-04",
     "lastUpdated": "2026-12-25",
     "minAndroid": "7.0",
     "mandatory": false,
     "releaseNotes": [
-        "Hotfix: Removed Take a Break from active technician shifts so active jobs show a single circular CHECK OUT button.",
-        "Hotfix: Added one-tap Check In & Start on the Technician tab when not yet clocked in today (posts attendance scan only once on first shift start).",
-        "Hotfix: Added DAILY ATTENDANCE PHOTOS (x/4) card in Technician Work Report displaying and attaching Morning In, Lunch Out, Afternoon In, and Leave photos.",
-        "Hotfix: Decoupled subsequent job starts and job Check Out from /app-attendance/events to prevent off-window NOT COUNTED scans."
+        "Hotfix: Added an attendance scan reminder banner on the Technician tab when Lunch Out, Afternoon In, or Leave is open (Go to Scan jumps to Attendance without ending active jobs).",
+        "Hotfix: Renamed the active-job circular button on the Technician tab from CHECK OUT to END JOB.",
+        "Hotfix: Added the Returned Reports screen (View All Returned Reports) for reviewing and resubmitting multiple returned reports without checking in again.",
+        "Hotfix: Locked attendance photos (Check-in, Check-out, and 4 daily scans) in Edit Returned Report so they cannot be deleted during revision."
     ],
     "changelog": [
+        {
+            "date": "2026-12-25",
+            "build": "v1.0.1 Hotfix (Build 2017)",
+            "items": {
+                "th": [
+                    "Hotfix: เพิ่มแถบเตือนไปสแกนลงเวลา (Lunch Out / Afternoon In / Leave) บนแท็บ Technician พร้อมปุ่ม \"ไปสแกน\" พาสลับไปแท็บ Attendance โดยไม่ปิดใบงาน",
+                    "Hotfix: เปลี่ยนปุ่มวงกลมปิดงานในแท็บ Technician จาก CHECK OUT เป็น END JOB (จบงาน) เพื่อแยกจากการลงเวลาออกงานชัดเจน",
+                    "Hotfix: เพิ่มหน้า \"รายงานที่ถูกตีกลับ\" (Returned Reports) สำหรับกรณีมีรายงานโดนตีกลับหลายงาน พร้อมปุ่มดูทั้งหมดจากการ์ดแจ้งเตือน",
+                    "Hotfix: ล็อกรูปลงเวลา (Check-in, Check-out และรูปสแกน 4 เวลา) ในหน้าแก้ไขรายงานตีกลับ ไม่ให้เผลอลบออก"
+                ],
+                "en": [
+                    "Hotfix: Added an attendance scan jump banner on the Technician tab for open Lunch Out, Afternoon In, and Leave windows (Go to Scan switches to Attendance without closing active jobs).",
+                    "Hotfix: Renamed the active-job circular button on the Technician tab from CHECK OUT to END JOB.",
+                    "Hotfix: Added a dedicated Returned Reports screen (View All Returned Reports) for reviewing and resubmitting multiple returned reports.",
+                    "Hotfix: Locked attendance photos (Check-in, Check-out, and 4 daily scans) in Edit Returned Report with a lock badge so they cannot be deleted."
+                ],
+                "ms": [
+                    "Hotfix: Menambah sepanduk peringatan imbasan kehadiran (Lunch Out / Afternoon In / Leave) pada tab Technician dengan butang Pergi Imbas tanpa menamatkan kerja aktif.",
+                    "Hotfix: Menukar nama butang bulat kerja aktif pada tab Technician daripada CHECK OUT kepada END JOB.",
+                    "Hotfix: Menambah skrin Laporan Dipulangkan (Lihat Semua Laporan Dipulangkan) untuk menyemak dan menghantar semula beberapa laporan yang dipulangkan.",
+                    "Hotfix: Mengunci foto kehadiran (Check-in, Check-out dan 4 imbasan harian) dalam Edit Laporan Dipulangkan supaya tidak boleh dipadam."
+                ]
+            }
+        },
         {
             "date": "2026-12-25",
             "build": "v1.0.1 Hotfix (Build 2016)",
@@ -330,15 +354,15 @@
             "abi": "arm64-v8a",
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
-            "sizeBytes": 24635796,
-            "sha256": "65876f9861085a244833d7f219a0d308e9dc5994fbb258069f090a4c44f8c8bc"
+            "sizeBytes": 24636036,
+            "sha256": "23c6fa2c0bc32e606070e4563d32ef052f01d51b18798763c944f5739ac1a37b"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
-            "sizeBytes": 22799364,
-            "sha256": "c6aa209d481661f54850beb7dedd84c021f7b4ae18499d49ac056376f8be398c"
+            "sizeBytes": 22815988,
+            "sha256": "f94ce3b9ed8f1dd5c2c1af265d37d7b182d6fddb53207254289b38bd890d3dd5"
         }
     ]
 }
