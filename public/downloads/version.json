@@ -1,18 +1,46 @@
 {
     "appName": "Cirrus EMS",
-    "version": "1.0.1",
-    "versionCode": 2017,
+    "version": "1.0.2",
+    "versionCode": 2018,
     "releaseDate": "2026-12-04",
     "lastUpdated": "2026-12-25",
     "minAndroid": "7.0",
-    "mandatory": false,
+    "mandatory": true,
     "releaseNotes": [
-        "Hotfix: Added an attendance scan reminder banner on the Technician tab when Lunch Out, Afternoon In, or Leave is open (Go to Scan jumps to Attendance without ending active jobs).",
-        "Hotfix: Renamed the active-job circular button on the Technician tab from CHECK OUT to END JOB.",
-        "Hotfix: Added the Returned Reports screen (View All Returned Reports) for reviewing and resubmitting multiple returned reports without checking in again.",
-        "Hotfix: Locked attendance photos (Check-in, Check-out, and 4 daily scans) in Edit Returned Report so they cannot be deleted during revision."
+        "Lead Technician Monitor: Live team progress ring, KPI filters, Jobs/Crew tabs, and paginated 5-per-page Work-Ticket cards.",
+        "Visual-first Technician User Manual inside the app (26 real screenshots) plus 12-page Thai PDF export.",
+        "2-stage overnight auto-cutoff (05:00 auto check-out, 07:00 overdue report auto-submit) running in-app and in Android background (day-by-day reporting; returned reports remain editable).",
+        "Work report photo limit raised to min 4 / max 50 with full-duration loading pop-up, plus Report Details & fullscreen photo viewer.",
+        "Auto-filter deleted/cancelled/orphaned Work Orders and Projects, 3-button New Job popup, background returned-report alerts, removed mid-day yellow banner, and strict forced updates."
     ],
     "changelog": [
+        {
+            "date": "2026-12-25",
+            "build": "v1.0.2 (Build 2018)",
+            "items": {
+                "th": [
+                    "เพิ่มหน้า Team Monitor สำหรับหัวหน้าช่าง (Lead Technician) ดูความคืบหน้ารวม KPI แท็บ Jobs/Crew และแบ่งหน้าละ 5 งานพร้อมชื่อช่างเด่นชัด",
+                    "เพิ่มคู่มือการใช้งานช่างในแอปแบบเน้นรูปใหญ่ 26 ภาพจริง พร้อมปุ่มดาวน์โหลด PDF ภาษาไทย 12 หน้า",
+                    "เพิ่มระบบตัดจบงานข้ามคืนอัตโนมัติ 2 จังหวะ (05:00 น. ตัดจบงาน → 07:00 น. ตัดจบรายงานอัตโนมัติ) ทั้งในแอปและเบื้องหลัง Android (ส่งรายงานแบบวันต่อวัน ส่วนรายงานที่โดนตีกลับยังแก้ส่งได้ปกติ)",
+                    "ขยายลิมิตรูปภาพรายงานเป็นขั้นต่ำ 4 / สูงสุด 50 รูป (รวมหน้าแก้ไขรายงานตีกลับ) พร้อม pop-up กำลังโหลดรูปครอบคลุมทุกจังหวะ และเพิ่มหน้ารายละเอียดรายงานพร้อมดูรูปเต็มจอ",
+                    "กรองงาน/Work Order/Project ที่ถูกลบหรือยกเลิกออกจากทุกหน้า, เพิ่ม pop-up งานใหม่ 3 ปุ่ม, แจ้งเตือนรายงานตีกลับนอกแอป, ลบแถบเหลืองระหว่างวันออกจากแท็บช่าง และเปิดบังคับอัปเดตเวอร์ชันล่าสุด"
+                ],
+                "en": [
+                    "Added Lead Technician Team Monitor with live team progress ring, KPI filters, Jobs/Crew tabs, and paginated 5-per-page Work-Ticket cards.",
+                    "Added visual-first in-app Technician Manual (26 real screenshots) and 12-page Thai PDF export.",
+                    "Added 2-stage overnight auto-cutoff (05:00 auto check-out, 07:00 overdue report auto-submit) running in-app and in Android background (day-by-day reporting; returned reports remain editable).",
+                    "Raised work report photo limit to min 4 / max 50 (including returned-report revision) with full-duration loading pop-up, and added Report Details with fullscreen photo viewer.",
+                    "Filtered deleted/cancelled/orphaned Work Orders and Projects, added 3-button New Job popup, background returned-report alerts, removed mid-day yellow banner, and enabled strict forced updates."
+                ],
+                "ms": [
+                    "Menambah Lead Technician Team Monitor dengan gelang kemajuan pasukan, penapis KPI, tab Jobs/Crew dan kad tiket 5 kerja setiap halaman.",
+                    "Menambah Manual Juruteknik visual dalam aplikasi (26 tangkapan skrin sebenar) dan eksport PDF Thai 12 halaman.",
+                    "Menambah potongan automatik semalaman 2 peringkat (05:00 daftar keluar automatik, 07:00 hantar laporan lewat automatik) dalam aplikasi dan latar belakang Android.",
+                    "Menaikkan had foto laporan kepada min 4 / maks 50 dengan pop-up muatan penuh serta menambah Butiran Laporan dan pemapar foto skrin penuh.",
+                    "Menapis Work Order dan Project yang dipadam/dibatalkan, pop-up kerja baharu 3 butang, amaran laporan dipulangkan di luar aplikasi, membuang sepanduk kuning tengah hari, dan mewajibkan kemas kini terkini."
+                ]
+            }
+        },
         {
             "date": "2026-12-25",
             "build": "v1.0.1 Hotfix (Build 2017)",
@@ -354,15 +382,15 @@
             "abi": "arm64-v8a",
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
-            "sizeBytes": 24636036,
-            "sha256": "23c6fa2c0bc32e606070e4563d32ef052f01d51b18798763c944f5739ac1a37b"
+            "sizeBytes": 27245938,
+            "sha256": "6be759f3cb6ded8e9e5e37b63e76dfe3cca253f1acabbd9ed58821907e168229"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
-            "sizeBytes": 22815988,
-            "sha256": "f94ce3b9ed8f1dd5c2c1af265d37d7b182d6fddb53207254289b38bd890d3dd5"
+            "sizeBytes": 25458658,
+            "sha256": "f0886709f12bf401d3f596a6a6affe12f4632100378126223f65f2c71a5fd284"
         }
     ]
 }
