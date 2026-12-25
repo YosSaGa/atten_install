@@ -1,19 +1,31 @@
 {
     "appName": "Cirrus EMS",
     "version": "1.0.2",
-    "versionCode": 2018,
+    "versionCode": 2019,
     "releaseDate": "2026-12-04",
     "lastUpdated": "2026-12-25",
     "minAndroid": "7.0",
     "mandatory": true,
     "releaseNotes": [
-        "Lead Technician Monitor: Live team progress ring, KPI filters, Jobs/Crew tabs, and paginated 5-per-page Work-Ticket cards.",
-        "Visual-first Technician User Manual inside the app (26 real screenshots) plus 12-page Thai PDF export.",
-        "2-stage overnight auto-cutoff (05:00 auto check-out, 07:00 overdue report auto-submit) running in-app and in Android background (day-by-day reporting; returned reports remain editable).",
-        "Work report photo limit raised to min 4 / max 50 with full-duration loading pop-up, plus Report Details & fullscreen photo viewer.",
-        "Auto-filter deleted/cancelled/orphaned Work Orders and Projects, 3-button New Job popup, background returned-report alerts, removed mid-day yellow banner, and strict forced updates."
+        "Hotfix: Office Report now auto-detects today's Leave Check-Out from the server when opened from the Quick Drawer or after an app update, unlocking submission immediately.",
+        "Includes all v1.0.2 features: Lead Technician Monitor, Visual Technician Manual + Thai PDF, 2-stage overnight auto-cutoff (05:00/07:00), 50-photo reports + loading pop-up, and strict forced updates."
     ],
     "changelog": [
+        {
+            "date": "2026-12-25",
+            "build": "v1.0.2 Hotfix (Build 2019)",
+            "items": {
+                "th": [
+                    "Hotfix: แก้หน้า Office Report ให้ตรวจเช็กสถานะสแกนออกงาน (Leave) ของวันนี้จากเซิร์ฟเวอร์อัตโนมัติเมื่อเปิดจากเมนูข้างหรือหลังอัปเดตแอป เพื่อให้ปุ่มส่งรายงานปลดล็อกถูกต้อง"
+                ],
+                "en": [
+                    "Hotfix: Office Report now auto-detects today's recorded Leave check-out from the server when opened from the Quick Drawer or after an app update, unlocking the submit button properly."
+                ],
+                "ms": [
+                    "Hotfix: Laporan Pejabat kini mengesan daftar keluar (Leave) hari ini secara automatik daripada pelayan apabila dibuka dari menu sisi atau selepas kemas kini aplikasi."
+                ]
+            }
+        },
         {
             "date": "2026-12-25",
             "build": "v1.0.2 (Build 2018)",
@@ -383,14 +395,14 @@
             "label": "มือถือรุ่นใหม่ (แนะนำ)",
             "file": "downloads/app-arm64-v8a-release.apk",
             "sizeBytes": 27245938,
-            "sha256": "6be759f3cb6ded8e9e5e37b63e76dfe3cca253f1acabbd9ed58821907e168229"
+            "sha256": "4881f2ff2a5f615150a78317e90710a37872b34b41587fa2404953a0dc02221e"
         },
         {
             "abi": "armeabi-v7a",
             "label": "มือถือรุ่นเก่า (32-bit)",
             "file": "downloads/app-armeabi-v7a-release.apk",
             "sizeBytes": 25458658,
-            "sha256": "f0886709f12bf401d3f596a6a6affe12f4632100378126223f65f2c71a5fd284"
+            "sha256": "99d6df74abe313dd7453a729f6ee7f5faea3963f6c8006ba4824454f68ae3282"
         }
     ]
 }
